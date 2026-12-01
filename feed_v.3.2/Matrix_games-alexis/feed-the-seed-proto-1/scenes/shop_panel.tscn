@@ -1,0 +1,267 @@
+[gd_scene format=3 uid="uid://ccn1wv5atg774"]
+
+[ext_resource type="Script" uid="uid://optr7sspifb2" path="res://scripts/shop_panel.gd" id="1_6jwop"]
+[ext_resource type="Texture2D" uid="uid://jviajwjje55c" path="res://assets/images/placeholder2.png" id="2_ieywd"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lnu2h"]
+bg_color = Color(0.40392157, 0.6784314, 0.39607844, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0scb4"]
+bg_color = Color(0.40392157, 0.6784314, 0.39607844, 1)
+
+[sub_resource type="Animation" id="Animation_ieywd"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("not_enough:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.8392157, 0.2784314, 0.28627452, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_e423a"]
+resource_name = "fade"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("not_enough:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.84955436, 0.18917707, 0.18713033, 1), Color(0.8509804, 0.1882353, 0.1882353, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_y8121"]
+_data = {
+&"RESET": SubResource("Animation_ieywd"),
+&"fade": SubResource("Animation_e423a")
+}
+
+[node name="shop_panel" type="Panel" unique_id=636949125]
+z_index = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -235.0
+offset_top = -202.0
+offset_right = 260.0
+offset_bottom = 193.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_lnu2h")
+script = ExtResource("1_6jwop")
+
+[node name="shop_label" type="Label" parent="." unique_id=1371605296]
+layout_mode = 0
+offset_left = 207.0
+offset_top = 10.0
+offset_right = 300.0
+offset_bottom = 57.0
+theme_override_font_sizes/font_size = 32
+text = "Shop"
+
+[node name="exit_shop" type="Button" parent="." unique_id=1989178135]
+layout_mode = 0
+offset_left = 361.0
+offset_top = 9.0
+offset_right = 485.0
+offset_bottom = 65.0
+theme_override_colors/font_color = Color(0.7923222, 0.21630847, 0.1601825, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_0scb4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0scb4")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0scb4")
+text = "EXIT"
+
+[node name="small_fert" type="TextureButton" parent="." unique_id=756309009]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -192.50002
+offset_top = -77.5
+offset_right = 167.5
+offset_bottom = 282.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = ExtResource("2_ieywd")
+texture_pressed = ExtResource("2_ieywd")
+texture_hover = ExtResource("2_ieywd")
+
+[node name="small" type="Label" parent="small_fert" unique_id=654881258]
+layout_mode = 0
+offset_left = -175.21686
+offset_top = 299.4404
+offset_right = 501.78314
+offset_bottom = 522.4404
+theme_override_font_sizes/font_size = 80
+text = "     Small: +5 Growth
+           5 coins"
+
+[node name="med_fert" type="TextureButton" parent="." unique_id=749781139]
+layout_mode = 0
+offset_left = 199.0
+offset_top = 116.0
+offset_right = 559.0
+offset_bottom = 476.0
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = ExtResource("2_ieywd")
+texture_pressed = ExtResource("2_ieywd")
+texture_hover = ExtResource("2_ieywd")
+
+[node name="med" type="Label" parent="med_fert" unique_id=543431160]
+layout_mode = 0
+offset_left = -153.31467
+offset_top = 310.13467
+offset_right = 619.6853
+offset_bottom = 533.13464
+theme_override_font_sizes/font_size = 80
+text = "Medium +10 Growth
+           10 Coins"
+
+[node name="big_fert" type="TextureButton" parent="." unique_id=1475545607]
+layout_mode = 0
+offset_left = 344.0
+offset_top = 116.0
+offset_right = 704.0
+offset_bottom = 476.0
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = ExtResource("2_ieywd")
+texture_pressed = ExtResource("2_ieywd")
+texture_hover = ExtResource("2_ieywd")
+
+[node name="big" type="Label" parent="big_fert" unique_id=983725425]
+layout_mode = 0
+offset_left = -65.706474
+offset_top = 320.82898
+offset_right = 617.2935
+offset_bottom = 543.829
+theme_override_font_sizes/font_size = 80
+text = "Large +15 Growth
+       15 coins"
+
+[node name="water_cup" type="TextureButton" parent="." unique_id=792823645]
+layout_mode = 0
+offset_left = 59.0
+offset_top = 265.0
+offset_right = 419.0
+offset_bottom = 625.0
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = ExtResource("2_ieywd")
+texture_pressed = ExtResource("2_ieywd")
+texture_hover = ExtResource("2_ieywd")
+
+[node name="cup" type="Label" parent="water_cup" unique_id=929583139]
+layout_mode = 0
+offset_left = -71.18178
+offset_top = 288.74603
+offset_right = 458.81824
+offset_bottom = 511.74603
+theme_override_font_sizes/font_size = 80
+text = "Cup: +5 water
+      5 coins"
+
+[node name="water_botle" type="TextureButton" parent="." unique_id=968733911]
+layout_mode = 0
+offset_left = 204.0
+offset_top = 264.0
+offset_right = 564.0
+offset_bottom = 624.0
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = ExtResource("2_ieywd")
+texture_pressed = ExtResource("2_ieywd")
+texture_hover = ExtResource("2_ieywd")
+
+[node name="bottole" type="Label" parent="water_botle" unique_id=2090442658]
+layout_mode = 0
+offset_left = -109.51048
+offset_top = 288.74603
+offset_right = 548.4895
+offset_bottom = 511.74603
+theme_override_font_sizes/font_size = 80
+text = "Bottle: +10 water
+       10 coins"
+
+[node name="water_can" type="TextureButton" parent="." unique_id=165989441]
+layout_mode = 0
+offset_left = 351.0
+offset_top = 262.0
+offset_right = 711.0
+offset_bottom = 622.0
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = ExtResource("2_ieywd")
+texture_pressed = ExtResource("2_ieywd")
+texture_hover = ExtResource("2_ieywd")
+
+[node name="Can" type="Label" parent="water_can" unique_id=514828510]
+layout_mode = 0
+offset_left = -71.18198
+offset_top = 294.0932
+offset_right = 501.81802
+offset_bottom = 517.0932
+theme_override_font_sizes/font_size = 80
+text = "Can: +15 water
+        15 coins"
+
+[node name="fert_label" type="Label" parent="." unique_id=907649982]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -59.5
+offset_top = 81.0
+offset_right = 59.5
+offset_bottom = 124.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 28
+text = "Fertilizer"
+
+[node name="water_label" type="Label" parent="." unique_id=1863908928]
+layout_mode = 0
+offset_left = 197.0
+offset_top = 232.0
+offset_right = 279.0
+offset_bottom = 271.0
+theme_override_font_sizes/font_size = 28
+text = "Water"
+
+[node name="not_enough" type="Label" parent="." unique_id=1716233109]
+visible = false
+layout_mode = 0
+offset_left = 124.0
+offset_top = 54.0
+offset_right = 376.0
+offset_bottom = 89.0
+theme_override_colors/font_color = Color(0.8392157, 0.2784314, 0.28627452, 0)
+theme_override_font_sizes/font_size = 25
+text = "NOT ENOUGH COINS"
+
+[node name="animationCoins" type="AnimationPlayer" parent="not_enough" unique_id=593363366]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_y8121")
+
+[connection signal="pressed" from="exit_shop" to="." method="_on_exit_shop_pressed"]
+[connection signal="pressed" from="small_fert" to="." method="_on_small_fert_pressed"]
+[connection signal="pressed" from="med_fert" to="." method="_on_med_fert_pressed"]
+[connection signal="pressed" from="big_fert" to="." method="_on_big_fert_pressed"]
+[connection signal="pressed" from="water_cup" to="." method="_on_water_cup_pressed"]
+[connection signal="pressed" from="water_botle" to="." method="_on_water_botle_pressed"]
+[connection signal="pressed" from="water_can" to="." method="_on_water_can_pressed"]
