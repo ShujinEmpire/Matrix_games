@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://c2ssyvxxy0mul"]
+
+[ext_resource type="Texture2D" uid="uid://dsa6civ4wrlg2" path="res://assets/sprites/dirt.png" id="1_5iev5"]
+[ext_resource type="Script" uid="uid://brsje7tyg8uxo" path="res://scripts/minigame.gd" id="1_22ed1"]
+[ext_resource type="PackedScene" uid="uid://8j75lf148pib" path="res://scenes/caterpillar.tscn" id="2_hwsak"]
+[ext_resource type="FontFile" uid="uid://1k1nfnsyhiwj" path="res://assets/fonts/PixelOperator-Bold.ttf" id="4_0dp5x"]
+[ext_resource type="Texture2D" uid="uid://6e2tw1nr18ri" path="res://assets/sprouts_lands/Farming_icons/seedling-farming-expansion/png/64/coin.png" id="5_qfvgk"]
+
+[node name="minigame" type="Node2D" unique_id=106126749]
+script = ExtResource("1_22ed1")
+
+[node name="dirt_back" type="Sprite2D" parent="." unique_id=1070381119]
+position = Vector2(573, 325)
+scale = Vector2(0.298, 0.17549998)
+texture = ExtResource("1_5iev5")
+
+[node name="caterpillar" parent="." unique_id=1510764900 instance=ExtResource("2_hwsak")]
+visible = false
+position = Vector2(-172, 230)
+speed = 9.223372e+18
+size_scale = Vector2(0.2, 0.2)
+
+[node name="caterpillar2" parent="." unique_id=1261824207 instance=ExtResource("2_hwsak")]
+visible = false
+position = Vector2(1289, 132)
+scale = Vector2(0.5338137, 0.4391686)
+speed = 350.0
+
+[node name="caterpillar3" parent="." unique_id=763895816 instance=ExtResource("2_hwsak")]
+visible = false
+position = Vector2(-121, 143)
+scale = Vector2(0.375, 0.3)
+speed = 300.0
+
+[node name="caterpillar4" parent="." unique_id=1831723720 instance=ExtResource("2_hwsak")]
+visible = false
+position = Vector2(154.00006, 778)
+scale = Vector2(0.5338137, 0.4391686)
+
+[node name="caterpillar5" parent="." unique_id=476773818 instance=ExtResource("2_hwsak")]
+visible = false
+position = Vector2(1296, 512)
+scale = Vector2(0.23213218, -0.36680144)
+
+[node name="time_label" type="Label" parent="." unique_id=1720443790]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 516.0
+offset_top = 2.0
+offset_right = 606.0
+offset_bottom = 44.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("4_0dp5x")
+theme_override_font_sizes/font_size = 52
+text = "TIMER"
+
+[node name="time_left" type="Timer" parent="." unique_id=1386736343]
+wait_time = 30.0
+one_shot = true
+
+[node name="CoinIcon" type="TextureRect" parent="." unique_id=640658058]
+offset_left = 12.0
+offset_top = 537.0
+offset_right = 106.0
+offset_bottom = 635.0
+texture = ExtResource("5_qfvgk")
+expand_mode = 1
