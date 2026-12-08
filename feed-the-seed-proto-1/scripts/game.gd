@@ -207,11 +207,10 @@ func _on_fade_timer_timeout() -> void:
 	
 	plant_hydrate = clamp(plant_hydrate,0,100)
 	$plant_bars.update_bars(plant_health, plant_hydrate, plant_growth)
-	
+	var invasion : bool
 	prob = randf()
 	if prob > 0 and prob <= .3:
-		care.disabled = false
-		game_ui.show_cat()
+		invasion = true
 	print(str(prob))
 	save_game()
 	prob = button_manager.get_prob()
@@ -221,6 +220,10 @@ func _on_fade_timer_timeout() -> void:
 		fade_scream.play("fade_out")
 		await fade_scream.animation_finished
 		$fade_transition.hide()
+		care.disabled = true
+		if invasion:
+			care.disabled = false
+			game_ui.show_cat()
 		shop.disabled = false
 		advance_day.disabled = false
 		feed.disabled = false
@@ -229,6 +232,10 @@ func _on_fade_timer_timeout() -> void:
 		$fade_transition/fade_animation.play("fade_out")
 		await $fade_transition/fade_animation.animation_finished
 		$fade_transition.hide()
+		care.disabled = true
+		if invasion:
+			care.disabled = false
+			game_ui.show_cat()
 		shop.disabled = false
 		advance_day.disabled = false
 		feed.disabled = false
