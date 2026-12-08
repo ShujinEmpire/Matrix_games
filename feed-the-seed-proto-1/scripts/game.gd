@@ -15,6 +15,8 @@ var prob:float
 @onready var plant_is_seed : bool
 @onready var plant_is_sprout : bool
 @onready var plant_is_grown : bool
+@onready var inventory : Dictionary
+@onready var plant_stage: Label = $plant_stage
 @onready var day_label: Label = $day_label
 @onready var plant: Node2D = $plant
 @onready var game_ui: Control = $GameUI
@@ -28,17 +30,34 @@ var prob:float
 
 
 func _ready() -> void:
-	coins = 100
+	load_game()
+	
+	inventory = {
+		"small_fert" : 0,
+		"med_fert" : 0,
+		"large_fert" : 0,
+		"water_cup" : 0,
+		"water_bottle" : 0,
+		"water_can" : 0
+	}
+	coins = 1000
 	plant_health = 100
 	plant_hydrate = 100
 	plant_growth_max = 100
 	plant_growth = 0
 	plant_is_seed = true
 	plant_is_sprout = false
-	print(str(prob)) 
+	
+	plant_stage.text = "Stage: Seedling"
+	care.disabled = true
+	
+	load_game()
+	care.disabled = true
 	day_label.text = "Day: " + str(day)
-	$plant_bars.update_bars(plant_health, plant_hydrate, plant_growth)
+	plant_bars.update_bars(plant_health, plant_hydrate, plant_growth)
+	plant_bars.set_growth_max(plant_growth_max)
 	$coin_panel/coins_count.text = str(coins)
+	get_tree().set_auto_accept_quit(false)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -65,12 +84,23 @@ func add_health(health: int) -> void:
 	plant_health = clamp(plant_health,0,100)
 	$plant_bars.update_bars(plant_health, plant_hydrate, plant_growth)
 
+
+func sub_health(health: int) -> void:
+	plant_health -= health
+	plant_health = clamp(plant_health,0,100)
+	$plant_bars.update_bars(plant_health, plant_hydrate, plant_growth)
+
 func get_health() -> int:
 	return plant_health
 
 
 func add_hydrate(hydrate: int) -> void:
 	plant_hydrate += hydrate
+	plant_hydrate = clamp(plant_hydrate,0,100)
+	$plant_bars.update_bars(plant_health, plant_hydrate, plant_growth)
+
+func sub_hydrate(hydrate : int) -> void:
+	plant_hydrate -= hydrate
 	plant_hydrate = clamp(plant_hydrate,0,100)
 	$plant_bars.update_bars(plant_health, plant_hydrate, plant_growth)
 
@@ -88,6 +118,30 @@ func get_growth() -> int:
 func get_max_growth() -> int:
 	return plant_growth_max
 
+func get_inv() -> Dictionary:
+	return inventory
+
+func new_inv(new_inven:Dictionary) -> void:
+	inventory = new_inven
+
+func inc_small_fert() -> void:
+	inventory["small_fert"] += 1
+
+func inc_med_fert() -> void:
+	inventory["med_fert"] += 1
+
+func inc_large_fert() -> void:
+	inventory["large_fert"] += 1
+
+func inc_water_cup() -> void:
+	inventory["water_cup"] += 1
+
+func inc_water_bottle() -> void:
+	inventory["water_bottle"] += 1
+
+func inc_water_can() -> void:
+	inventory["water_can"] += 1
+
 func _on_fade_timer_timeout() -> void:
 	day += 1
 	
@@ -97,23 +151,26 @@ func _on_fade_timer_timeout() -> void:
 		plant_health -= 10
 	elif plant_hydrate <= 30 and plant_hydrate >= 0:
 		plant_health -= 15
+	else:
+		add_health(10) #only adds when water above 80
 	
-	if plant_growth >= 0 and plant_growth <= 29:
-		plant_hydrate -= 20
-		plant_growth += 5
-	elif plant_growth >= 30 and plant_growth <= 60:
-		plant_hydrate -= 15
-		plant_growth += 3
-	elif plant_growth >= 61 and plant_growth <= 80:
-		plant_hydrate -= 10
-		plant_growth += 2
-	elif plant_growth > 80 and plant_growth <= 100:
-		plant_hydrate -= 5
-		plant_growth += 1
+	if plant_growth >= 0 and plant_growth <= plant_growth_max - 71:
+		sub_hydrate(20) 
+		add_growth(5)  
+	elif plant_growth >= plant_growth_max - 70 and plant_growth <= plant_growth_max - 40:
+		sub_hydrate(15) 
+		add_growth(3) 
+	elif plant_growth >= plant_growth_max - 39 and plant_growth <= plant_growth_max - 20:
+		sub_hydrate(10) 
+		add_growth(2) 
+	elif plant_growth > plant_growth_max - 20 and plant_growth <= plant_growth_max:
+		sub_hydrate(5) 
+		add_growth(1) 
 	
 	
 	if plant_health <= 0:
 		get_tree().change_scene_to_file("res://scenes/game_over.tscn")
+		return
 	
 	day_label.text = "Day: " + str(day)
 
@@ -124,13 +181,29 @@ func _on_fade_timer_timeout() -> void:
 		add_health(100)
 		plant_is_seed = false
 		plant_growth_max = 150
+		plant_stage.text = "Stage: Sproutling"
 		plant_bars.set_growth_max(plant_growth_max)
-	
+	elif plant_growth >= plant_growth_max and plant_is_sprout:
+		plant.flower()
+		plant_growth = 0
+		plant_is_grown = true
+		add_health(100)
+		plant_is_sprout = false
+		plant_growth_max = 150
+		plant_stage.text = "Stage: Fully Grown!"
+		plant_bars.set_growth_max(plant_growth_max)
 	
 	plant_hydrate = clamp(plant_hydrate,0,100)
 	$plant_bars.update_bars(plant_health, plant_hydrate, plant_growth)
 	
+	prob = randf()
+	if prob > 0 and prob <= .3:
+		care.disabled = false
+	print(str(prob))
+	save_game()
 	prob = button_manager.get_prob()
+	print(str(prob))
+	
 	if prob > 0 and prob <= .1:
 		fade_scream.play("fade_out")
 		await fade_scream.animation_finished
@@ -139,7 +212,6 @@ func _on_fade_timer_timeout() -> void:
 		advance_day.disabled = false
 		feed.disabled = false
 		water.disabled = false
-		care.disabled = false
 	else:
 		$fade_transition/fade_animation.play("fade_out")
 		await $fade_transition/fade_animation.animation_finished
@@ -148,18 +220,8 @@ func _on_fade_timer_timeout() -> void:
 		advance_day.disabled = false
 		feed.disabled = false
 		water.disabled = false
-		care.disabled = false
 
 
-
-func _on_exit_shop_pressed() -> void:
-	click.play()
-	$Background.modulate = 'ffffff'
-	plant.show()
-	$shop_panel.hide()
-	button_manager.visible = true
-	game_ui.show()
-	$settings2.show()
 
 
 func _on_settings_pressed() -> void:
@@ -167,3 +229,122 @@ func _on_settings_pressed() -> void:
 	button_manager.hide()
 	game_ui.hide()
 	$settings.show()
+
+func hide_game() -> void:
+	$Background.hide()
+	$plant.hide()
+	$DayPanel.hide()
+	$coin_panel.hide()
+	$settings2.hide()
+	$day_label.hide()
+	$PlantStatusPanel.hide()
+	$plant_bars.hide()
+	$button_manager2.hide()
+	$plant_stage.hide()
+
+func show_game() -> void:
+	$Background.show()
+	$plant.show()
+	$DayPanel.show()
+	$coin_panel.show()
+	$settings2.show()
+	$day_label.show()
+	$PlantStatusPanel.show()
+	$plant_bars.show()
+	$button_manager2.show()
+	$plant_stage.show()
+	
+
+const SAVE_PATH := "user://plant_save.dat"
+
+
+func save_game() -> void:
+	var stage := "seed"
+	if plant_is_grown:
+		stage = "grown"
+	elif plant_is_sprout:
+		stage = "sprout"
+
+	var data := {
+		"day": day,
+		"coins": coins,
+		"stage": stage,
+		"health": plant_health,
+		"hydration": plant_hydrate,
+		"growth": plant_growth,
+		"inventory": inventory,
+		"care_available": not care.disabled,
+	}
+
+	var temp_path := SAVE_PATH + ".tmp"
+	var file := FileAccess.open(temp_path, FileAccess.WRITE)
+	if file == null:
+		push_warning("Could not open the save file for writing.")
+		return
+
+	file.store_var(data)
+	file.flush()
+	var write_error := file.get_error()
+	file.close()
+
+	if write_error != OK:
+		push_warning("Could not write the save file.")
+		return
+
+	var rename_error := DirAccess.rename_absolute(
+		ProjectSettings.globalize_path(temp_path),
+		ProjectSettings.globalize_path(SAVE_PATH)
+	)
+	if rename_error != OK:
+		push_warning("Could not replace the save file.")
+
+
+func load_game() -> void:
+	if not FileAccess.file_exists(SAVE_PATH):
+		return
+
+	var file := FileAccess.open(SAVE_PATH, FileAccess.READ)
+	if file == null:
+		push_warning("Could not open the save file.")
+		return
+
+	var data: Variant = file.get_var()
+	file.close()
+	if not (data is Dictionary):
+		push_warning("The save file could not be read.")
+		return
+
+	day = data.get("day", day)
+	coins = data.get("coins", coins)
+	plant_health = data.get("health", plant_health)
+	plant_hydrate = data.get("hydration", plant_hydrate)
+	plant_growth = data.get("growth", plant_growth)
+	care.disabled = not data.get("care_available", false)
+
+	var saved_inventory: Variant = data.get("inventory", {})
+	if saved_inventory is Dictionary:
+		inventory.merge(saved_inventory, true)
+
+	var stage: String = data.get("stage", "seed")
+	plant_is_sprout = stage == "sprout"
+	plant_is_grown = stage == "grown"
+	plant_is_seed = not plant_is_sprout and not plant_is_grown
+
+	if plant_is_sprout:
+		plant.plant_sprout()
+		plant_stage.text = "Stage: Sproutling"
+		plant_growth_max = 150
+	elif plant_is_grown:
+		plant.flower()
+		plant_stage.text = "Stage: Fully Grown!"
+		plant_growth_max = 150
+
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_WM_CLOSE_REQUEST:
+		save_game()
+		get_tree().quit()
+
+
+func _exit_tree() -> void:
+	get_tree().set_auto_accept_quit(true)

@@ -25,7 +25,6 @@ func _on_shop_pressed() -> void:
 
 func _on_advance_day_pressed() -> void:
 	prob = randf()
-	print(str(prob))
 	click.play()
 	shop.disabled = true
 	advance_day.disabled = true

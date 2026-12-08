@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://8j75lf148pib"]
+
+[ext_resource type="Script" uid="uid://dhdwo30bi6clo" path="res://scripts/caterpillar.gd" id="1_0kni5"]
+[ext_resource type="Texture2D" uid="uid://dly42j4jx6oo8" path="res://assets/sprites/Lime-green caterpillar animation sprite.png" id="1_jmvrn"]
+
+[node name="caterpillar" type="Area2D" unique_id=1510764900]
+script = ExtResource("1_0kni5")
+
+[node name="caterpillar_sprite" type="Sprite2D" parent="." unique_id=1274451020]
+scale = Vector2(0.50371224, 0.50371224)
+texture = ExtResource("1_jmvrn")
+
+[node name="cat_collision" type="CollisionPolygon2D" parent="." unique_id=1445316580]
+position = Vector2(-13, 19)
+scale = Vector2(1.0000001, 1.0000001)
+polygon = PackedVector2Array(61.5, -225.99998, 83.5, -210.99998, 99.5, -186.99998, 107.5, -115, 96.5, -60, 69.5, -20, 54.5, 16, 42.5, 55.99997, 43.5, 72.99997, 64.5, 156.99997, 70.5, 195.99997, 53.5, 228.99997, 36.5, 224.99997, -18.5, 231.99997, -56.5, 218.99997, -78.5, 187.99997, -88.5, 171.99997, -93.5, 114.99997, -106.5, 59.99997, -76.5, -49, -15.5, -161.99998, 23.5, -215.99998)
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

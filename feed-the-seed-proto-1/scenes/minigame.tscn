@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://c2ssyvxxy0mul"]
+
+[ext_resource type="Texture2D" uid="uid://dsa6civ4wrlg2" path="res://assets/sprites/dirt.png" id="1_5iev5"]
+[ext_resource type="Script" uid="uid://brsje7tyg8uxo" path="res://scripts/minigame.gd" id="1_22ed1"]
+[ext_resource type="FontFile" uid="uid://1k1nfnsyhiwj" path="res://assets/fonts/PixelOperator-Bold.ttf" id="4_0dp5x"]
+[ext_resource type="Texture2D" uid="uid://6e2tw1nr18ri" path="res://assets/sprouts_lands/Farming_icons/seedling-farming-expansion/png/64/coin.png" id="5_qfvgk"]
+[ext_resource type="AudioStream" uid="uid://bblniyoqo7e7q" path="res://assets/sound/ack_cut.mp3" id="6_jwi4h"]
+
+[node name="minigame" type="Node2D" unique_id=106126749]
+script = ExtResource("1_22ed1")
+
+[node name="dirt_back" type="Sprite2D" parent="." unique_id=1070381119]
+position = Vector2(573, 325)
+scale = Vector2(0.298, 0.17549998)
+texture = ExtResource("1_5iev5")
+
+[node name="time_label" type="Label" parent="." unique_id=1720443790]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 516.0
+offset_top = 2.0
+offset_right = 606.0
+offset_bottom = 44.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("4_0dp5x")
+theme_override_font_sizes/font_size = 52
+text = "TIMER"
+
+[node name="time_left" type="Timer" parent="." unique_id=1386736343]
+wait_time = 30.0
+one_shot = true
+
+[node name="CoinIcon" type="TextureRect" parent="." unique_id=640658058]
+offset_left = -9.0
+offset_top = 557.0
+offset_right = 85.0
+offset_bottom = 655.0
+texture = ExtResource("5_qfvgk")
+expand_mode = 1
+
+[node name="coins" type="Label" parent="CoinIcon" unique_id=1934801614]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 49.0
+offset_top = 25.0
+offset_right = 136.0
+offset_bottom = 78.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("4_0dp5x")
+theme_override_font_sizes/font_size = 52
+text = "0"
+
+[node name="ack" type="AudioStreamPlayer2D" parent="." unique_id=1543966229]
+stream = ExtResource("6_jwi4h")
+volume_db = -5.473
+
+[node name="spawn_timer" type="Timer" parent="." unique_id=705879088]
+one_shot = true
+autostart = true
+
+[node name="small_left" type="Label" parent="." unique_id=2071176462]
+offset_left = 184.0
+offset_top = 588.0
+offset_right = 339.0
+offset_bottom = 639.0
+theme_override_fonts/font = ExtResource("4_0dp5x")
+theme_override_font_sizes/font_size = 30
+text = "Smalls"
+
+[node name="med_left" type="Label" parent="." unique_id=36772067]
+offset_left = 495.0
+offset_top = 582.0
+offset_right = 641.0
+offset_bottom = 638.0
+theme_override_fonts/font = ExtResource("4_0dp5x")
+theme_override_font_sizes/font_size = 30
+text = "Meds"
+
+[node name="big_left" type="Label" parent="." unique_id=756588990]
+offset_left = 875.0
+offset_top = 581.0
+offset_right = 1002.0
+offset_bottom = 642.0
+theme_override_fonts/font = ExtResource("4_0dp5x")
+theme_override_font_sizes/font_size = 30
+text = "Bigs"
+
+[connection signal="timeout" from="time_left" to="." method="_on_time_left_timeout"]
+[connection signal="timeout" from="spawn_timer" to="." method="_on_spawn_timer_timeout"]

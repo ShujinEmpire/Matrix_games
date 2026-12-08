@@ -26,6 +26,43 @@ region = Rect2(58, 6, 28, 20)
 atlas = ExtResource("1_bt76a")
 region = Rect2(58, 6, 28, 20)
 
+[sub_resource type="Animation" id="Animation_djwj0"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_e0pfi"]
+resource_name = "coins_gained"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_o3bws"]
+_data = {
+&"RESET": SubResource("Animation_djwj0"),
+&"coins_gained": SubResource("Animation_e0pfi")
+}
+
 [node name="GameUI" type="Control" unique_id=1844800265]
 layout_mode = 3
 anchors_preset = 15
@@ -161,6 +198,20 @@ offset_top = 36.0
 offset_right = 86.0
 offset_bottom = 78.0
 texture = ExtResource("5_3huio")
+
+[node name="coins_gained" type="Label" parent="." unique_id=771994542]
+layout_mode = 0
+offset_left = 598.0
+offset_top = 513.0
+offset_right = 765.0
+offset_bottom = 544.0
+theme_override_colors/font_color = Color(1, 1, 1, 0)
+theme_override_fonts/font = ExtResource("2_djwj0")
+theme_override_font_sizes/font_size = 30
+text = "Coins_gained"
+
+[node name="AnimationCoins" type="AnimationPlayer" parent="coins_gained" unique_id=1510192657]
+libraries/ = SubResource("AnimationLibrary_o3bws")
 
 [connection signal="mouse_entered" from="FeedButton" to="." method="_on_feed_button_mouse_entered"]
 [connection signal="mouse_exited" from="FeedButton" to="." method="_on_feed_button_mouse_exited"]

@@ -25,16 +25,16 @@ corner_radius_top_left = 12
 corner_radius_top_right = 12
 
 [node name="PlantStatusPanel" type="Panel" unique_id=910947613]
-offset_left = 5.0
-offset_top = 163.0
-offset_right = 355.0
-offset_bottom = 395.0
+offset_left = 7.0
+offset_top = 177.0
+offset_right = 412.0
+offset_bottom = 515.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_546in")
 
 [node name="StatusHeader" type="Panel" parent="." unique_id=1408646694]
 layout_mode = 0
-offset_right = 350.0
-offset_bottom = 45.0
+offset_right = 404.0
+offset_bottom = 41.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_l6mh8")
 
 [node name="Label" type="Label" parent="." unique_id=367736977]

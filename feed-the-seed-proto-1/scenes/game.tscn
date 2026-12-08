@@ -10,11 +10,13 @@
 [ext_resource type="PackedScene" uid="uid://d0mpgrti5furk" path="res://scenes/plant.tscn" id="6_p57ef"]
 [ext_resource type="AudioStream" uid="uid://ib4n7q6nbb6o" path="res://assets/sound/minecraft-click_0JTy0CI6.mp3" id="7_u5sy4"]
 [ext_resource type="AudioStream" uid="uid://e4psi33o4p8l" path="res://assets/sound/chicken-on-tree-screaming.mp3" id="8_gee14"]
-[ext_resource type="Script" uid="uid://optr7sspifb2" path="res://scripts/shop_panel.gd" id="8_ir15t"]
+[ext_resource type="PackedScene" uid="uid://ccn1wv5atg774" path="res://scenes/shop_panel.tscn" id="8_ir15t"]
 [ext_resource type="PackedScene" uid="uid://dkacsuvx10fn4" path="res://scenes/background_music.tscn" id="9_0tnpc"]
 [ext_resource type="PackedScene" uid="uid://xtng1w4di8yy" path="res://scenes/game_ui.tscn" id="10_kvpfn"]
 [ext_resource type="PackedScene" uid="uid://1erj0i1ublio" path="res://scenes/settings.tscn" id="10_vtaks"]
 [ext_resource type="PackedScene" uid="uid://bgmcp5ahfpue4" path="res://scenes/button_manager.tscn" id="11_dinhu"]
+[ext_resource type="PackedScene" uid="uid://dadrmytjwe2vy" path="res://scenes/water_inv.tscn" id="16_ca42v"]
+[ext_resource type="PackedScene" uid="uid://cgqm6ot3a54af" path="res://scenes/fert_inv.tscn" id="17_rysoc"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ir15t"]
 bg_color = Color(0.3134358, 0.5433818, 0.86341584, 1)
@@ -156,16 +158,6 @@ _data = {
 &"fade_out": SubResource("Animation_vtaks")
 }
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lnu2h"]
-bg_color = Color(0.40392157, 0.6784314, 0.39607844, 1)
-corner_radius_top_left = 32
-corner_radius_top_right = 32
-corner_radius_bottom_right = 32
-corner_radius_bottom_left = 32
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0scb4"]
-bg_color = Color(0.40392157, 0.6784314, 0.39607844, 1)
-
 [node name="Game" type="Node2D" unique_id=1160167892]
 script = ExtResource("1_yqjtg")
 
@@ -175,14 +167,16 @@ scale = Vector2(2.1654344, 1.875)
 texture = ExtResource("2_yqjtg")
 
 [node name="plant" parent="." unique_id=809955899 instance=ExtResource("6_p57ef")]
-position = Vector2(120, 119)
-scale = Vector2(0.80301785, 0.7856949)
+position = Vector2(261.00003, 183)
+scale = Vector2(0.76199794, 0.7358303)
 
 [node name="DayPanel" parent="." unique_id=308189022 instance=ExtResource("3_ir15t")]
 
 [node name="coin_panel" parent="." unique_id=1816223565 instance=ExtResource("3_kvuet")]
-offset_top = 4.0
-offset_bottom = 59.0
+offset_left = 235.0
+offset_top = 3.0
+offset_right = 435.0
+offset_bottom = 58.0
 
 [node name="coins_count" type="Label" parent="coin_panel" unique_id=2124105320]
 layout_mode = 0
@@ -236,50 +230,18 @@ libraries/ = SubResource("AnimationLibrary_kvpfn")
 wait_time = 2.5
 one_shot = true
 
-[node name="shop_panel" type="Panel" parent="." unique_id=277334893]
+[node name="shop_panel" parent="." unique_id=636949125 instance=ExtResource("8_ir15t")]
 visible = false
-z_index = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = 326.0
-offset_top = 119.0
-offset_right = 821.0
-offset_bottom = 514.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_lnu2h")
-script = ExtResource("8_ir15t")
-
-[node name="shop_label" type="Label" parent="shop_panel" unique_id=1809313289]
-layout_mode = 0
-offset_left = 207.0
-offset_top = 10.0
-offset_right = 300.0
-offset_bottom = 57.0
-theme_override_font_sizes/font_size = 32
-text = "Shop"
-
-[node name="exit_shop" type="Button" parent="shop_panel" unique_id=1545625777]
-layout_mode = 0
-offset_left = 361.0
-offset_top = 9.0
-offset_right = 485.0
-offset_bottom = 65.0
-theme_override_colors/font_color = Color(0.7923222, 0.21630847, 0.1601825, 1)
-theme_override_font_sizes/font_size = 20
-theme_override_styles/normal = SubResource("StyleBoxFlat_0scb4")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_0scb4")
-theme_override_styles/hover = SubResource("StyleBoxFlat_0scb4")
-text = "EXIT"
+offset_left = 428.0
+offset_top = 135.0
+offset_right = 923.0
+offset_bottom = 530.0
 
 [node name="plant_bars" parent="." unique_id=829884784 instance=ExtResource("5_iywne")]
-offset_left = 19.0
-offset_top = 231.0
-offset_right = 216.0
-offset_bottom = 296.0
+offset_left = 24.0
+offset_top = 256.0
+offset_right = 221.0
+offset_bottom = 321.0
 
 [node name="click" type="AudioStreamPlayer2D" parent="." unique_id=914892574]
 stream = ExtResource("7_u5sy4")
@@ -301,14 +263,35 @@ offset_top = 160.0
 offset_right = 923.0
 offset_bottom = 516.0
 
-[node name="GameUI" parent="." unique_id=1844800265 instance=ExtResource("10_kvpfn")]
-
 [node name="button_manager2" parent="." unique_id=1048232435 instance=ExtResource("11_dinhu")]
 offset_left = -76.0
 offset_top = -29.0
 offset_right = 69.0
 offset_bottom = 24.0
 
+[node name="plant_stage" type="Label" parent="." unique_id=58169853]
+offset_left = 35.0
+offset_top = 449.0
+offset_right = 254.0
+offset_bottom = 477.0
+theme_override_font_sizes/font_size = 26
+text = "plant_stage"
+
+[node name="water_inv" parent="." unique_id=632023851 instance=ExtResource("16_ca42v")]
+visible = false
+offset_left = 672.0
+offset_top = 298.0
+offset_right = 672.0
+offset_bottom = 298.0
+
+[node name="fert_inv" parent="." unique_id=1360256711 instance=ExtResource("17_rysoc")]
+visible = false
+offset_left = 671.0
+offset_top = 298.0
+offset_right = 671.0
+offset_bottom = 298.0
+
+[node name="GameUI" parent="." unique_id=1844800265 instance=ExtResource("10_kvpfn")]
+
 [connection signal="pressed" from="settings2" to="." method="_on_settings_pressed"]
 [connection signal="timeout" from="fade_transition/fade_timer" to="." method="_on_fade_timer_timeout"]
-[connection signal="pressed" from="shop_panel/exit_shop" to="." method="_on_exit_shop_pressed"]
