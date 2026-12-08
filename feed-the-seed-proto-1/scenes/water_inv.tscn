@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://diksc6ykl7onq" path="res://scripts/water_inv.gd" id="1_umvjf"]
 [ext_resource type="Texture2D" uid="uid://jviajwjje55c" path="res://assets/images/placeholder2.png" id="2_qy13p"]
+[ext_resource type="AudioStream" uid="uid://cuk2m7wxq0ny1" path="res://assets/sound/gopgopgopp.mp3" id="3_qy13p"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nsnjv"]
 bg_color = Color(0.40392157, 0.6784314, 0.39607844, 1)
@@ -203,6 +204,10 @@ text = "YOU DON\"T HAVE ANY"
 [node name="animationWater" type="AnimationPlayer" parent="Panel/not_enough" unique_id=1876710066]
 root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_umvjf")
+
+[node name="drink" type="AudioStreamPlayer2D" parent="." unique_id=1716240850]
+stream = ExtResource("3_qy13p")
+bus = &"SFX"
 
 [connection signal="visibility_changed" from="Panel" to="." method="_on_panel_visibility_changed"]
 [connection signal="pressed" from="Panel/water_cup" to="." method="_on_water_cup_pressed"]

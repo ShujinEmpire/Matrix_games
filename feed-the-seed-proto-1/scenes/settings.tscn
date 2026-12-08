@@ -4,6 +4,7 @@
 [ext_resource type="FontFile" uid="uid://1k1nfnsyhiwj" path="res://assets/fonts/PixelOperator-Bold.ttf" id="2_es4n0"]
 [ext_resource type="Script" uid="uid://ckyyxvctrcru0" path="res://scripts/music.gd" id="3_gis3k"]
 [ext_resource type="Script" uid="uid://c6rnuwi625r6a" path="res://scripts/sfx.gd" id="4_83j8s"]
+[ext_resource type="Script" uid="uid://bkpbur23cnefo" path="res://scripts/screen_toggle.gd" id="5_es4n0"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ssvqc"]
 bg_color = Color(0.6467749, 0.83246994, 0.5290699, 1)
@@ -148,7 +149,20 @@ theme_override_fonts/font = ExtResource("2_es4n0")
 theme_override_font_sizes/font_size = 32
 text = "SFX"
 
+[node name="Screen_toggle" type="CheckButton" parent="." unique_id=475214139]
+layout_mode = 0
+offset_left = 21.5
+offset_top = 212.0
+offset_right = 207.5
+offset_bottom = 246.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_es4n0")
+theme_override_font_sizes/font_size = 24
+text = "Fullscreen"
+script = ExtResource("5_es4n0")
+
 [connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]
 [connection signal="pressed" from="exit_settings" to="." method="_on_exit_settings_pressed"]
 [connection signal="value_changed" from="Music" to="Music" method="_on_music_value_changed"]
 [connection signal="value_changed" from="SFX" to="SFX" method="_on_value_changed"]
+[connection signal="toggled" from="Screen_toggle" to="Screen_toggle" method="_on_toggled"]

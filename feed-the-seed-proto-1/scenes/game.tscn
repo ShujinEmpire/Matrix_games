@@ -15,6 +15,7 @@
 [ext_resource type="PackedScene" uid="uid://xtng1w4di8yy" path="res://scenes/game_ui.tscn" id="10_kvpfn"]
 [ext_resource type="PackedScene" uid="uid://1erj0i1ublio" path="res://scenes/settings.tscn" id="10_vtaks"]
 [ext_resource type="PackedScene" uid="uid://bgmcp5ahfpue4" path="res://scenes/button_manager.tscn" id="11_dinhu"]
+[ext_resource type="AudioStream" uid="uid://cb2cqivbclewt" path="res://assets/sound/re-zero-return-by-death2.mp3" id="11_ssvqc"]
 [ext_resource type="PackedScene" uid="uid://dadrmytjwe2vy" path="res://scenes/water_inv.tscn" id="16_ca42v"]
 [ext_resource type="PackedScene" uid="uid://cgqm6ot3a54af" path="res://scenes/fert_inv.tscn" id="17_rysoc"]
 
@@ -245,6 +246,11 @@ offset_bottom = 321.0
 
 [node name="click" type="AudioStreamPlayer2D" parent="." unique_id=914892574]
 stream = ExtResource("7_u5sy4")
+volume_db = 1.5
+bus = &"SFX"
+
+[node name="returned" type="AudioStreamPlayer2D" parent="." unique_id=269499743]
+stream = ExtResource("11_ssvqc")
 volume_db = 1.5
 bus = &"SFX"
 

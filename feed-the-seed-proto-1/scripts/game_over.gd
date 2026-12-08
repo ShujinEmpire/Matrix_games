@@ -13,4 +13,10 @@ func _on_quit_button_pressed() -> void:
 
 
 func _on_try_again_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://scenes/game.tscn")
+	var tree := get_tree()
+	tree.set_meta("retry_from_game_over", true)
+
+	var error := tree.change_scene_to_file("res://scenes/game.tscn")
+	if error != OK:
+		tree.remove_meta("retry_from_game_over")
+		push_error("Could not open the game scene.")

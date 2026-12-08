@@ -17,3 +17,6 @@ func flower() -> void:
 	sprout_sprite.hide()
 	flower_sprite.show()
 	flower_sprite.play("default")
+
+func hide_seed() -> void:
+	seed_sprite.hide()

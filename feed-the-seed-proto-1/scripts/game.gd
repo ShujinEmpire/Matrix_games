@@ -26,11 +26,14 @@ var prob:float
 @onready var water: TextureButton = $GameUI/WaterButton
 @onready var care: TextureButton = $GameUI/CareButton
 @onready var plant_bars: Control = $plant_bars
-
-
+@onready var returned : bool
+@onready var stage
 
 func _ready() -> void:
-	load_game()
+	if get_tree().has_meta("retry_from_game_over"):
+		get_tree().remove_meta("retry_from_game_over")
+		returned = true
+		$"returned".play()
 	
 	inventory = {
 		"small_fert" : 0,
@@ -52,6 +55,15 @@ func _ready() -> void:
 	care.disabled = true
 	
 	load_game()
+	
+	if not plant_is_seed:
+		plant.hide_seed()
+	
+	if returned:
+		plant_hydrate = 100
+		plant_growth = 0
+		returned = false
+	
 	care.disabled = true
 	day_label.text = "Day: " + str(day)
 	plant_bars.update_bars(plant_health, plant_hydrate, plant_growth)
@@ -199,6 +211,7 @@ func _on_fade_timer_timeout() -> void:
 	prob = randf()
 	if prob > 0 and prob <= .3:
 		care.disabled = false
+		game_ui.show_cat()
 	print(str(prob))
 	save_game()
 	prob = button_manager.get_prob()
@@ -258,9 +271,10 @@ func show_game() -> void:
 const SAVE_PATH := "user://plant_save.dat"
 
 
-func save_game() -> void:
-	var stage := "seed"
-	if plant_is_grown:
+func save_game() -> void: 
+	if plant_is_seed:
+		stage = "seed"
+	elif plant_is_grown:
 		stage = "grown"
 	elif plant_is_sprout:
 		stage = "sprout"
@@ -325,9 +339,9 @@ func load_game() -> void:
 	if saved_inventory is Dictionary:
 		inventory.merge(saved_inventory, true)
 
-	var stage: String = data.get("stage", "seed")
-	plant_is_sprout = stage == "sprout"
-	plant_is_grown = stage == "grown"
+	var stage2: String = data.get("stage", stage)
+	plant_is_sprout = stage2 == "sprout"
+	plant_is_grown = stage2 == "grown"
 	plant_is_seed = not plant_is_sprout and not plant_is_grown
 
 	if plant_is_sprout:

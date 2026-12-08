@@ -21,6 +21,8 @@ extends Control
 @onready var active_minigame = null
 @onready var coins_gained: Label = $coins_gained
 @onready var animation_coins: AnimationPlayer = $coins_gained/AnimationCoins
+@onready var caterpillar_sign: TextureRect = $CareButton/Caterpillar_sign
+@onready var money: AudioStreamPlayer2D = $money
 
 
 func _on_feed_button_pressed() -> void:
@@ -99,14 +101,18 @@ func _on_minigame_finished(coins_earned: int) -> void:
 	
 	show_buttons()
 	game.show_game()
+	caterpillar_sign.hide()
 	care.disabled = true
 	
+	money.play()
 	coins_gained.text = "Coins Gained: " + str(coins_earned)
 	coins_gained.show()
 	animation_coins.play("coins_gained")
 	await animation_coins.animation_finished
 	coins_gained.hide()
 
+func show_cat() -> void:
+	caterpillar_sign.show()
 
 func hide_buttons() -> void:
 	feed.hide()

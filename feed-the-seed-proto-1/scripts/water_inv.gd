@@ -2,6 +2,7 @@ extends Control
 
 @onready var game: Node2D = $".."
 @onready var click: AudioStreamPlayer2D = $"../click"
+@onready var drink: AudioStreamPlayer2D = $drink
 @onready var water_inv: Control = $"."
 @onready var button_manager: Control = $"../button_manager2"
 @onready var game_ui: Control = $"../GameUI"
@@ -49,6 +50,7 @@ func _on_water_cup_pressed() -> void:
 		ammount = clamp(ammount, 0, 1000)
 		inventory["water_cup"] = ammount
 		cup_owned.text = "Owned: " + str(ammount)
+		drink.play()
 		game.add_hydrate(5)
 		
 
@@ -70,6 +72,7 @@ func _on_water_botle_pressed() -> void:
 		ammount = clamp(ammount, 0, 1000)
 		inventory["water_bottle"] = ammount
 		bottle_owned.text = "Owned: " + str(ammount)
+		drink.play()
 		game.add_hydrate(10)
 
 func _on_water_can_pressed() -> void:
@@ -90,6 +93,7 @@ func _on_water_can_pressed() -> void:
 		ammount = clamp(ammount, 0, 1000)
 		inventory["water_can"] = ammount
 		can_owned.text = "Owned: " + str(ammount)
+		drink.play()
 		game.add_hydrate(15)
 
 
