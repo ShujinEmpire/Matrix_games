@@ -1,0 +1,212 @@
+[gd_scene format=3 uid="uid://ba1xhbw2jtoys"]
+
+[ext_resource type="Script" uid="uid://idca4p5rcok1" path="res://scripts/tutorial.gd" id="1_tutorial"]
+[ext_resource type="FontFile" uid="uid://1k1nfnsyhiwj" path="res://assets/fonts/PixelOperator-Bold.ttf" id="2_font"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_focus"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.91, 0.671, 0.243, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_left = 4.0
+expand_margin_top = 4.0
+expand_margin_right = 4.0
+expand_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hover"]
+content_margin_left = 20.0
+content_margin_top = 10.0
+content_margin_right = 20.0
+content_margin_bottom = 10.0
+bg_color = Color(0.337, 0.478, 0.278, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button"]
+content_margin_left = 20.0
+content_margin_top = 10.0
+content_margin_right = 20.0
+content_margin_bottom = 10.0
+bg_color = Color(0.247, 0.369, 0.216, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="Theme" id="Theme_tutorial"]
+default_font = ExtResource("2_font")
+default_font_size = 24
+Button/colors/font_color = Color(0.965, 0.957, 0.871, 1)
+Button/colors/font_focus_color = Color(1, 1, 1, 1)
+Button/colors/font_hover_color = Color(1, 1, 1, 1)
+Button/colors/font_pressed_color = Color(1, 1, 1, 1)
+Button/styles/focus = SubResource("StyleBoxFlat_focus")
+Button/styles/hover = SubResource("StyleBoxFlat_hover")
+Button/styles/normal = SubResource("StyleBoxFlat_button")
+Button/styles/pressed = SubResource("StyleBoxFlat_hover")
+Label/colors/font_color = Color(0.216, 0.235, 0.161, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.965, 0.957, 0.871, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.247, 0.369, 0.216, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_color = Color(0.08, 0.14, 0.08, 0.4)
+shadow_size = 12
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_items"]
+content_margin_left = 16.0
+content_margin_top = 12.0
+content_margin_right = 16.0
+content_margin_bottom = 12.0
+bg_color = Color(0.875, 0.898, 0.769, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="tutorial" type="CanvasLayer" unique_id=1141328483]
+layer = 100
+script = ExtResource("1_tutorial")
+
+[node name="tutorial" type="Control" parent="." unique_id=1217083883]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_tutorial")
+
+[node name="background" type="ColorRect" parent="tutorial" unique_id=1067655316]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.078, 0.141, 0.09, 0.78)
+
+[node name="margin" type="MarginContainer" parent="tutorial" unique_id=537082696]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="center" type="CenterContainer" parent="tutorial/margin" unique_id=850168305]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="panel" type="PanelContainer" parent="tutorial/margin/center" unique_id=1155684267]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="margin" type="MarginContainer" parent="tutorial/margin/center/panel" unique_id=1929620907]
+layout_mode = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 28
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 28
+
+[node name="vbox" type="VBoxContainer" parent="tutorial/margin/center/panel/margin" unique_id=357103186]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="progress_label" type="Label" parent="tutorial/margin/center/panel/margin/vbox" unique_id=865023126]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.337, 0.478, 0.278, 1)
+theme_override_font_sizes/font_size = 22
+text = "Tutorial"
+
+[node name="title_label" type="Label" parent="tutorial/margin/center/panel/margin/vbox" unique_id=622461134]
+layout_mode = 2
+theme_override_font_sizes/font_size = 39
+text = "Is this your first time playing?"
+autowrap_mode = 3
+
+[node name="body_label" type="Label" parent="tutorial/margin/center/panel/margin/vbox" unique_id=1940844569]
+custom_minimum_size = Vector2(0, 88)
+layout_mode = 2
+autowrap_mode = 3
+
+[node name="starter_pack" type="GridContainer" parent="tutorial/margin/center/panel/margin/vbox" unique_id=686932347]
+visible = false
+layout_mode = 2
+theme_override_constants/h_separation = 16
+columns = 2
+
+[node name="water" type="PanelContainer" parent="tutorial/margin/center/panel/margin/vbox/starter_pack" unique_id=1599995287]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_items")
+
+[node name="water_label" type="Label" parent="tutorial/margin/center/panel/margin/vbox/starter_pack/water" unique_id=85039677]
+layout_mode = 2
+text = "WATER
+Cup of Water: 1
+Bottle of Water: 1
+Watering Can: 1"
+
+[node name="fertilizer" type="PanelContainer" parent="tutorial/margin/center/panel/margin/vbox/starter_pack" unique_id=779725252]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_items")
+
+[node name="fertilizer_label" type="Label" parent="tutorial/margin/center/panel/margin/vbox/starter_pack/fertilizer" unique_id=1995226835]
+layout_mode = 2
+text = "FERTILIZER
+Bag of Fertilizer: 1
+Sack of Fertilizer: 1
+Wheel Barrel of Ferrtlizer: 1"
+
+[node name="buttons" type="HBoxContainer" parent="tutorial/margin/center/panel/margin/vbox" unique_id=762088446]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="back" type="Button" parent="tutorial/margin/center/panel/margin/vbox/buttons" unique_id=327169896]
+visible = false
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "Back"
+
+[node name="no" type="Button" parent="tutorial/margin/center/panel/margin/vbox/buttons" unique_id=1531254114]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "No"
+
+[node name="spacer" type="Control" parent="tutorial/margin/center/panel/margin/vbox/buttons" unique_id=1394781496]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="yes" type="Button" parent="tutorial/margin/center/panel/margin/vbox/buttons" unique_id=859188602]
+custom_minimum_size = Vector2(120, 48)
+layout_mode = 2
+text = "Yes"
+
+[connection signal="pressed" from="tutorial/margin/center/panel/margin/vbox/buttons/back" to="." method="_on_back_pressed"]
+[connection signal="pressed" from="tutorial/margin/center/panel/margin/vbox/buttons/no" to="." method="_on_no_pressed"]
+[connection signal="pressed" from="tutorial/margin/center/panel/margin/vbox/buttons/yes" to="." method="_on_yes_pressed"]

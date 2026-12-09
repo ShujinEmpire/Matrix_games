@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://deyo6ftglv3s5"]
+
+[ext_resource type="PackedScene" uid="uid://0a75i4f77n3u" path="res://scenes/game.tscn" id="1_game"]
+[ext_resource type="PackedScene" uid="uid://ba1xhbw2jtoys" path="res://scenes/tutorial.tscn" id="2_tutorial"]
+
+[node name="Game" unique_id=1305315635 instance=ExtResource("1_game")]
+
+[node name="tutorial" parent="." index="19" unique_id=1415233038 instance=ExtResource("2_tutorial")]

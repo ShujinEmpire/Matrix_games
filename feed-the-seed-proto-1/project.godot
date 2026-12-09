@@ -21,6 +21,8 @@ buses/default_bus_layout="uid://dmq0t4ogwhiku"
 
 [autoload]
 
+Tutorial="*res://scripts/tutorial_manager.gd"
+
 BackgroundMusic="uid://dkacsuvx10fn4"
 GameOverScene="uid://d0ymk7p23bvra"
 Sfx="*uid://c6rnuwi625r6a"
