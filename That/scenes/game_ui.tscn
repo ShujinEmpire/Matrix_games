@@ -1,0 +1,222 @@
+[gd_scene format=3 uid="uid://xtng1w4di8yy"]
+
+[ext_resource type="Script" uid="uid://dxc0m7v87tris" path="res://scripts/game_ui.gd" id="1_djwj0"]
+[ext_resource type="FontFile" uid="uid://1k1nfnsyhiwj" path="res://assets/fonts/PixelOperator-Bold.ttf" id="2_djwj0"]
+[ext_resource type="Texture2D" uid="uid://bx1fdkfo601ne" path="res://assets/sprites/Pastel plant care sprite atlas.png" id="2_e0pfi"]
+[ext_resource type="Texture2D" uid="uid://2b6nnwvajy3u" path="res://assets/sprites/52CAF089-F862-4F8F-8097-EB629A958032.PNG" id="4_u2dgd"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3huio"]
+atlas = ExtResource("2_e0pfi")
+region = Rect2(25.582, 631.356, 420.5, 217)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_e0pfi"]
+load_path = "res://.godot/imported/Pastel plant care sprite atlas.png-81ed6442e98951d10dc696f386a63150.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_djwj0"]
+atlas = SubResource("CompressedTexture2D_e0pfi")
+region = Rect2(23.243225, 625.0136, 431.88718, 209.23236)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_o3bws"]
+load_path = "res://.godot/imported/Pastel plant care sprite atlas.png-81ed6442e98951d10dc696f386a63150.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e0pfi"]
+atlas = SubResource("CompressedTexture2D_o3bws")
+region = Rect2(24.312836, 624.68695, 444.52005, 217.91748)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3huio"]
+load_path = "res://.godot/imported/Pastel plant care sprite atlas.png-81ed6442e98951d10dc696f386a63150.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o3bws"]
+atlas = SubResource("CompressedTexture2D_3huio")
+region = Rect2(22.176605, 630.1479, 438.2036, 213.18011)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0dnje"]
+atlas = ExtResource("4_u2dgd")
+region = Rect2(1037.9199, 3.2359238, 498.08008, 523.8586)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sjwyb"]
+atlas = ExtResource("2_e0pfi")
+region = Rect2(459.4028, 627.8452, 429.51846, 216.33832)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u2dgd"]
+atlas = ExtResource("2_e0pfi")
+region = Rect2(460.809, 625.519, 429.518, 216.338)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_igvt4"]
+load_path = "res://.godot/imported/Pastel plant care sprite atlas.png-81ed6442e98951d10dc696f386a63150.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qsicu"]
+atlas = SubResource("CompressedTexture2D_igvt4")
+region = Rect2(459.908, 633.952, 429.518, 216.338)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2rmtt"]
+atlas = ExtResource("4_u2dgd")
+region = Rect2(0, 553.73145, 508.73392, 470.26855)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5kh4o"]
+atlas = ExtResource("2_e0pfi")
+region = Rect2(896.5226, 624.58105, 439.77637, 207.60736)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s2npe"]
+atlas = ExtResource("2_e0pfi")
+region = Rect2(895.472, 623.109, 439.776, 207.607)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g2v8e"]
+atlas = ExtResource("2_e0pfi")
+region = Rect2(894.413, 625.295, 439.776, 207.607)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1kaiv"]
+atlas = ExtResource("2_e0pfi")
+region = Rect2(881.672, 618.416, 439.776, 207.607)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x8pta"]
+atlas = ExtResource("4_u2dgd")
+region = Rect2(519.3887, 557.28296, 472.36072, 479.46387)
+
+[node name="GameUI" type="Control" unique_id=1844800265]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -6.0
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_djwj0")
+
+[node name="FeedButton" type="TextureButton" parent="." unique_id=1817795856]
+custom_minimum_size = Vector2(180, 75)
+layout_mode = 0
+offset_left = 26.0
+offset_top = 531.0
+offset_right = 273.0
+offset_bottom = 661.0
+texture_normal = SubResource("AtlasTexture_3huio")
+texture_pressed = SubResource("AtlasTexture_djwj0")
+texture_hover = SubResource("AtlasTexture_e0pfi")
+texture_disabled = SubResource("AtlasTexture_o3bws")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="feed_label" type="Label" parent="FeedButton" unique_id=1013784047]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = 4.0
+offset_right = -21.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.14117648, 0.23137255, 0.16470589, 1)
+theme_override_fonts/font = ExtResource("2_djwj0")
+theme_override_font_sizes/font_size = 40
+text = "       FEED"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FeedIcon" type="TextureRect" parent="FeedButton" unique_id=1788806781]
+layout_mode = 0
+offset_left = 23.0
+offset_top = 21.0
+offset_right = 107.0
+offset_bottom = 95.0
+texture = SubResource("AtlasTexture_0dnje")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="WaterButton" type="TextureButton" parent="." unique_id=897551800]
+custom_minimum_size = Vector2(180, 75)
+layout_mode = 0
+offset_left = 307.0
+offset_top = 531.0
+offset_right = 554.0
+offset_bottom = 661.0
+texture_normal = SubResource("AtlasTexture_sjwyb")
+texture_pressed = SubResource("AtlasTexture_u2dgd")
+texture_hover = SubResource("AtlasTexture_qsicu")
+texture_disabled = SubResource("AtlasTexture_qsicu")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="water_label" type="Label" parent="WaterButton" unique_id=1592979112]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -7.0
+offset_top = 1.0
+offset_right = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.14117648, 0.23137255, 0.16470589, 1)
+theme_override_fonts/font = ExtResource("2_djwj0")
+theme_override_font_sizes/font_size = 40
+text = "     
+       WATER
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WaterIcon" type="TextureRect" parent="WaterButton" unique_id=853232086]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 28.0
+offset_right = 104.0
+offset_bottom = 102.0
+texture = SubResource("AtlasTexture_2rmtt")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CareButton" type="TextureButton" parent="." unique_id=1560462210]
+custom_minimum_size = Vector2(180, 75)
+layout_mode = 0
+offset_left = 591.0
+offset_top = 528.0
+offset_right = 836.0
+offset_bottom = 654.0
+texture_normal = SubResource("AtlasTexture_5kh4o")
+texture_pressed = SubResource("AtlasTexture_s2npe")
+texture_hover = SubResource("AtlasTexture_g2v8e")
+texture_disabled = SubResource("AtlasTexture_1kaiv")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="care_label" type="Label" parent="CareButton" unique_id=1506897692]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -7.0
+offset_top = 14.0
+offset_right = -24.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.14117648, 0.23137255, 0.16470589, 1)
+theme_override_fonts/font = ExtResource("2_djwj0")
+theme_override_font_sizes/font_size = 40
+text = "      CARE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CareIcon" type="TextureRect" parent="CareButton" unique_id=1659923831]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 35.0
+offset_right = 98.0
+offset_bottom = 109.0
+texture = SubResource("AtlasTexture_x8pta")
+expand_mode = 1
+stretch_mode = 5
+
+[connection signal="mouse_entered" from="FeedButton" to="." method="_on_feed_button_mouse_entered"]
+[connection signal="mouse_exited" from="FeedButton" to="." method="_on_feed_button_mouse_exited"]
+[connection signal="pressed" from="FeedButton" to="." method="_on_feed_button_pressed"]
+[connection signal="mouse_entered" from="WaterButton" to="." method="_on_water_button_mouse_entered"]
+[connection signal="mouse_exited" from="WaterButton" to="." method="_on_water_button_mouse_exited"]
+[connection signal="pressed" from="WaterButton" to="." method="_on_water_button_pressed"]
+[connection signal="mouse_entered" from="CareButton" to="." method="_on_care_button_mouse_entered"]
+[connection signal="mouse_exited" from="CareButton" to="." method="_on_care_button_mouse_exited"]
+[connection signal="pressed" from="CareButton" to="." method="_on_care_button_pressed"]

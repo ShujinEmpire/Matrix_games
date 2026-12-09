@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://yspn35oes6nc"]
+
+[ext_resource type="Texture2D" uid="uid://bx1fdkfo601ne" path="res://assets/sprites/Pastel plant care sprite atlas.png" id="1_7xoew"]
+[ext_resource type="FontFile" uid="uid://1k1nfnsyhiwj" path="res://assets/fonts/PixelOperator-Bold.ttf" id="1_trei5"]
+[ext_resource type="Texture2D" uid="uid://bov0dykh6lxa2" path="res://assets/Icon_images/Подсолнух пиксель арт.png" id="3_g42jb"]
+[ext_resource type="Texture2D" uid="uid://drawm85gpbi1t" path="res://assets/Icon_images/ -35.png" id="4_ir1po"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rysoc"]
+texture = ExtResource("1_7xoew")
+region_rect = Rect2(33.402588, 22.195602, 627.43774, 585.0578)
+
+[node name="PlantStatusPanel" type="Panel" unique_id=910947613]
+offset_left = 7.0
+offset_top = 177.0
+offset_right = 375.0
+offset_bottom = 515.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_rysoc")
+
+[node name="Label" type="Label" parent="." unique_id=367736977]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -75.0
+offset_top = 34.0
+offset_right = 69.0
+offset_bottom = 60.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.14117648, 0.23137255, 0.16470589, 1)
+theme_override_fonts/font = ExtResource("1_trei5")
+theme_override_font_sizes/font_size = 25
+text = "PLANT STATUS"
+horizontal_alignment = 1
+
+[node name="titleDivider" type="ColorRect" parent="." unique_id=1053011189]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 64.0
+offset_right = 335.0
+offset_bottom = 68.0
+color = Color(0.5686275, 0.6666667, 0.5019608, 1)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1383378608]
+layout_mode = 0
+offset_left = 63.0
+offset_top = 30.0
+offset_right = 110.0
+offset_bottom = 68.0
+texture = ExtResource("3_g42jb")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=918895937]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 34.0
+offset_right = 80.0
+offset_bottom = 72.0
+texture = ExtResource("4_ir1po")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect5" type="TextureRect" parent="." unique_id=470888675]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 43.0
+offset_right = 63.0
+offset_bottom = 70.0
+texture = ExtResource("4_ir1po")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect6" type="TextureRect" parent="." unique_id=177447856]
+layout_mode = 0
+offset_left = 304.0
+offset_top = 42.0
+offset_right = 347.0
+offset_bottom = 69.0
+texture = ExtResource("4_ir1po")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect4" type="TextureRect" parent="." unique_id=1885901716]
+layout_mode = 0
+offset_left = 286.0
+offset_top = 33.0
+offset_right = 333.0
+offset_bottom = 71.0
+texture = ExtResource("4_ir1po")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=811793645]
+layout_mode = 0
+offset_left = 251.0
+offset_top = 29.0
+offset_right = 298.0
+offset_bottom = 67.0
+texture = ExtResource("3_g42jb")
+expand_mode = 1
+stretch_mode = 5

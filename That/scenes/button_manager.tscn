@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://bgmcp5ahfpue4"]
+
+[ext_resource type="Script" uid="uid://m3v6qexah585" path="res://scripts/button_manager.gd" id="1_cmmsf"]
+[ext_resource type="Texture2D" uid="uid://dj0ds0d4a1puq" path="res://assets/Icon_images/shop_Icon.png" id="2_aifwd"]
+[ext_resource type="FontFile" uid="uid://1k1nfnsyhiwj" path="res://assets/fonts/PixelOperator-Bold.ttf" id="2_cmmsf"]
+[ext_resource type="Texture2D" uid="uid://bx1fdkfo601ne" path="res://assets/sprites/Pastel plant care sprite atlas.png" id="4_cmmsf"]
+[ext_resource type="Texture2D" uid="uid://2b6nnwvajy3u" path="res://assets/sprites/52CAF089-F862-4F8F-8097-EB629A958032.PNG" id="5_cmmsf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kqmts"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cmmsf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cmmsf"]
+bg_color = Color(0.76862746, 0.8392157, 0.6431373, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_j7rhk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aifwd"]
+atlas = ExtResource("2_aifwd")
+region = Rect2(1625.1534, 1625.4594, 1281.351, 1001.93884)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cnbpa"]
+texture = ExtResource("4_cmmsf")
+region_rect = Rect2(1332.7234, 623.74316, 441.2766, 229.07715)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_u2dgd"]
+texture = ExtResource("4_cmmsf")
+region_rect = Rect2(1332.723, 623.743, 441.277, 229.077)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bt76a"]
+texture = ExtResource("4_cmmsf")
+region_rect = Rect2(1313.965, 623.743, 441.277, 229.077)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cmmsf"]
+atlas = ExtResource("5_cmmsf")
+region = Rect2(1043.2473, 530.6461, 492.7527, 493.35388)
+
+[node name="button_manager" type="Control" unique_id=1048232435]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -652.0
+offset_top = -356.0
+offset_right = -507.0
+offset_bottom = -303.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cmmsf")
+
+[node name="shop" type="Button" parent="." unique_id=882512333]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 996.5
+offset_top = 33.0
+offset_right = 1155.5
+offset_bottom = 157.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kqmts")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_cmmsf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_cmmsf")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_j7rhk")
+text = "
+"
+icon = SubResource("AtlasTexture_aifwd")
+icon_alignment = 1
+expand_icon = true
+
+[node name="advance_day" type="Button" parent="." unique_id=1852829482]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.036000002
+anchor_top = -0.109000005
+anchor_right = -0.036000002
+anchor_bottom = -0.109000005
+offset_left = 923.22
+offset_top = 559.777
+offset_right = 1232.22
+offset_bottom = 696.777
+theme_override_colors/font_color = Color(0.14117648, 0.23137255, 0.16470589, 1)
+theme_override_fonts/font = ExtResource("2_cmmsf")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxTexture_cnbpa")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_u2dgd")
+theme_override_styles/hover = SubResource("StyleBoxTexture_bt76a")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_cnbpa")
+text = "SKIP DAY
+"
+
+[node name="DayIcon" type="TextureRect" parent="advance_day" unique_id=1843882244]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 34.0
+offset_right = 98.0
+offset_bottom = 98.0
+texture = SubResource("AtlasTexture_cmmsf")
+expand_mode = 1
+stretch_mode = 5
+
+[connection signal="pressed" from="shop" to="." method="_on_shop_pressed"]
+[connection signal="pressed" from="advance_day" to="." method="_on_advance_day_pressed"]

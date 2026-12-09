@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://des41w66gu8p6"]
+
+[ext_resource type="Texture2D" uid="uid://bx1fdkfo601ne" path="res://assets/sprites/Pastel plant care sprite atlas.png" id="1_ohq8x"]
+[ext_resource type="Texture2D" uid="uid://dxh6mue37xn5i" path="res://assets/Icon_images/Coin stack Vectors - Download Free High-Quality Vectors | Magnific (formerly Freepik).png" id="2_07es1"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cmmsf"]
+texture = ExtResource("1_ohq8x")
+region_rect = Rect2(1251.2666, 154.9794, 522.7334, 232.61234)
+
+[node name="CoinPanel" type="Panel" unique_id=1816223565]
+offset_left = 557.0
+offset_top = 1.0
+offset_right = 703.0
+offset_bottom = 59.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_cmmsf")
+
+[node name="CoinIcon" type="TextureRect" parent="." unique_id=55525802]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 4.0
+offset_right = 58.0
+offset_bottom = 52.0
+texture = ExtResource("2_07es1")
+expand_mode = 1

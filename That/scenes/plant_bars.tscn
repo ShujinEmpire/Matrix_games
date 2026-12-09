@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://xt4roojiy80a"]
+
+[ext_resource type="Script" uid="uid://bxevj5c65dv7x" path="res://scripts/plant_bars.gd" id="1_13ixv"]
+[ext_resource type="Texture2D" uid="uid://jflt72ewkifw" path="res://assets/images/Transparent plant health bar overlay.png" id="2_eviar"]
+[ext_resource type="Texture2D" uid="uid://dmbbtkqxmet7x" path="res://assets/images/health_under.png" id="2_kd3to"]
+[ext_resource type="Texture2D" uid="uid://c6sjjvw4na5iq" path="res://assets/images/health_progress.png" id="4_vygxf"]
+[ext_resource type="Texture2D" uid="uid://co8w00xhagvn0" path="res://assets/images/water_under.png" id="5_mfkid"]
+[ext_resource type="FontFile" uid="uid://1k1nfnsyhiwj" path="res://assets/fonts/PixelOperator-Bold.ttf" id="5_xj608"]
+[ext_resource type="Texture2D" uid="uid://bvdveoaaku5m6" path="res://assets/images/water_over.png" id="6_xj608"]
+[ext_resource type="Texture2D" uid="uid://dt4cjal8fmcne" path="res://assets/images/water_progress.png" id="7_slt21"]
+
+[node name="plant_bars" type="Control" unique_id=829884784]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 52.0
+offset_top = 62.0
+offset_right = 407.0
+offset_bottom = 174.0
+script = ExtResource("1_13ixv")
+
+[node name="health_bar" type="TextureProgressBar" parent="." unique_id=596717644]
+layout_mode = 0
+offset_left = -10.0
+offset_top = -16.000004
+offset_right = 2159.0
+offset_bottom = 709.0
+scale = Vector2(0.12572989, 0.08546907)
+value = 1.0
+texture_under = ExtResource("2_kd3to")
+texture_over = ExtResource("2_eviar")
+texture_progress = ExtResource("4_vygxf")
+texture_progress_offset = Vector2(620, 174)
+
+[node name="health_label" type="Label" parent="." unique_id=1929007263]
+layout_mode = 0
+offset_left = 7.0
+offset_top = -32.0
+offset_right = 56.0
+offset_bottom = -9.0
+theme_override_colors/font_color = Color(0.24705882, 0.40784314, 0.21960784, 1)
+theme_override_fonts/font = ExtResource("5_xj608")
+theme_override_font_sizes/font_size = 18
+text = "Health"
+
+[node name="health_label2" type="Label" parent="." unique_id=724469482]
+layout_mode = 0
+offset_left = 142.0
+offset_top = 5.0
+offset_right = 231.0
+offset_bottom = 28.0
+theme_override_font_sizes/font_size = 15
+text = "Health_num"
+
+[node name="temp_growth" type="TextureProgressBar" parent="." unique_id=808298312]
+layout_mode = 0
+offset_left = -10.0
+offset_top = 133.0
+offset_right = 2159.0
+offset_bottom = 858.0
+scale = Vector2(0.12486401, 0.07921987)
+value = 1.0
+texture_under = ExtResource("2_kd3to")
+texture_over = ExtResource("2_eviar")
+texture_progress = ExtResource("4_vygxf")
+texture_progress_offset = Vector2(620, 174)
+
+[node name="growth_label" type="Label" parent="." unique_id=45068766]
+layout_mode = 0
+offset_left = 11.0
+offset_top = 118.0
+offset_right = 73.0
+offset_bottom = 138.0
+theme_override_colors/font_color = Color(0.4745098, 0.3137255, 0.2, 1)
+theme_override_fonts/font = ExtResource("5_xj608")
+theme_override_font_sizes/font_size = 18
+text = "GROWTH"
+
+[node name="growth_num" type="Label" parent="." unique_id=2101851473]
+layout_mode = 0
+offset_left = 140.0
+offset_top = 151.0
+offset_right = 228.0
+offset_bottom = 171.0
+theme_override_font_sizes/font_size = 14
+text = "Growth_num"
+
+[node name="water_bar" type="TextureProgressBar" parent="." unique_id=1106712031]
+layout_mode = 0
+offset_left = -15.0
+offset_top = 55.0
+offset_right = 2157.0
+offset_bottom = 779.0
+scale = Vector2(0.13373737, 0.089594245)
+value = 1.0
+texture_under = ExtResource("5_mfkid")
+texture_over = ExtResource("6_xj608")
+texture_progress = ExtResource("7_slt21")
+texture_progress_offset = Vector2(647, 190)
+
+[node name="hydration_label" type="Label" parent="." unique_id=1159402917]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 42.0
+offset_right = 86.0
+offset_bottom = 65.0
+theme_override_colors/font_color = Color(0.15686275, 0.39607844, 0.5411765, 1)
+theme_override_fonts/font = ExtResource("5_xj608")
+theme_override_font_sizes/font_size = 18
+text = "Hydration"
+
+[node name="hydration_label2" type="Label" parent="." unique_id=1761988103]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 78.0
+offset_right = 249.0
+offset_bottom = 101.0
+theme_override_font_sizes/font_size = 14
+text = "  Hydration_num"

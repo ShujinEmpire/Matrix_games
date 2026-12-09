@@ -1,0 +1,278 @@
+[gd_scene format=3 uid="uid://ftj4ugygdlwj"]
+
+[ext_resource type="PackedScene" uid="uid://1erj0i1ublio" path="res://scenes/settings.tscn" id="1_i4r0b"]
+[ext_resource type="Script" uid="uid://df3kfwm2k046j" path="res://scripts/settings_main_menu.gd" id="2_p0lr1"]
+[ext_resource type="Texture2D" uid="uid://b45xfhj3apcvo" path="res://assets/sprites/thin_double_pixel_border.png" id="3_lve00"]
+[ext_resource type="Texture2D" uid="uid://wr6xart22xpu" path="res://assets/sprites/pixel_exit_button.png" id="4_68yed"]
+[ext_resource type="Texture2D" uid="uid://c24d3hgryii3e" path="res://assets/sprites/Vintage Pixel Game Icon Trio.png" id="4_eigjj"]
+[ext_resource type="Texture2D" uid="uid://c22ih0nhg67sk" path="res://assets/sprites/slider_grabber.png" id="4_ymhxn"]
+[ext_resource type="Texture2D" uid="uid://db37kcbil4m7c" path="res://assets/sprites/6073CF69-57CF-48AC-89BF-6C9B806EB552.PNG" id="5_l5nfu"]
+[ext_resource type="FontFile" uid="uid://1k1nfnsyhiwj" path="res://assets/fonts/PixelOperator-Bold.ttf" id="7_l5nfu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_546in"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ren0k"]
+bg_color = Color(0.83137256, 0.88235295, 0.7764706, 0.7058824)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.2509804, 0.36078432, 0.23137255, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xgt2h"]
+texture = ExtResource("3_lve00")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_546in"]
+atlas = ExtResource("4_eigjj")
+region = Rect2(755, -6, 701, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l6mh8"]
+atlas = ExtResource("4_eigjj")
+region = Rect2(1437, 0, 735, 740)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ren0k"]
+atlas = ExtResource("4_eigjj")
+region = Rect2(0, 0, 758, 746)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_68yed"]
+texture = ExtResource("4_68yed")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_eigjj"]
+texture = ExtResource("4_68yed")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l5nfu"]
+texture = ExtResource("4_68yed")
+
+[sub_resource type="Gradient" id="Gradient_lve00"]
+colors = PackedColorArray(1, 0.9411765, 0.84705883, 1, 1, 0.9411765, 0.84705883, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_lve00"]
+gradient = SubResource("Gradient_lve00")
+width = 14
+height = 22
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ymhxn"]
+content_margin_left = 0.0
+content_margin_top = 8.0
+content_margin_right = 0.0
+content_margin_bottom = 8.0
+bg_color = Color(0.6392157, 0.70980394, 0.57254905, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2509804, 0.36078432, 0.23137255, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_68yed"]
+content_margin_left = 0.0
+content_margin_top = 8.0
+content_margin_right = 0.0
+content_margin_bottom = 8.0
+bg_color = Color(0.39215687, 0.5176471, 0.32941177, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2509804, 0.36078432, 0.23137255, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eigjj"]
+content_margin_left = 0.0
+content_margin_top = 8.0
+content_margin_right = 0.0
+content_margin_bottom = 8.0
+bg_color = Color(0.45882353, 0.5882353, 0.3882353, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2509804, 0.36078432, 0.23137255, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="Gradient" id="Gradient_68yed"]
+colors = PackedColorArray(1, 0.9411765, 0.84705883, 1, 1, 0.9411765, 0.84705883, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_68yed"]
+gradient = SubResource("Gradient_68yed")
+width = 14
+height = 22
+
+[node name="settings_main_menu" unique_id=1614109875 instance=ExtResource("1_i4r0b")]
+theme_override_styles/panel = SubResource("StyleBoxFlat_546in")
+script = ExtResource("2_p0lr1")
+
+[node name="SettingsBackground" type="Panel" parent="." index="0" unique_id=1332009790]
+layout_mode = 1
+offset_left = 4.5
+offset_top = -12.0
+offset_right = 114.7
+offset_bottom = 84.25
+scale = Vector2(5, 4)
+theme_override_styles/panel = SubResource("StyleBoxFlat_ren0k")
+
+[node name="musicBackground" type="Panel" parent="SettingsBackground" index="0" unique_id=1244576270]
+layout_mode = 0
+offset_left = 20.8
+offset_top = 24.25
+offset_right = 98.8
+offset_bottom = 46.25
+theme_override_styles/panel = SubResource("StyleBoxTexture_xgt2h")
+
+[node name="MusicIcon" type="TextureRect" parent="SettingsBackground/musicBackground" index="0" unique_id=1789185301]
+layout_mode = 0
+offset_left = -14.4
+offset_top = 1.25
+offset_right = -1.1999989
+offset_bottom = 18.25
+texture = SubResource("AtlasTexture_546in")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SfxBackground" type="Panel" parent="SettingsBackground" index="1" unique_id=1884639188]
+layout_mode = 0
+offset_left = 20.8
+offset_top = 50.5
+offset_right = 98.8
+offset_bottom = 72.5
+theme_override_styles/panel = SubResource("StyleBoxTexture_xgt2h")
+
+[node name="SfxIcon" type="TextureRect" parent="SettingsBackground/SfxBackground" index="0" unique_id=2072645777]
+layout_mode = 0
+offset_left = -15.000001
+offset_top = 1.25
+offset_bottom = 16.25
+texture = SubResource("AtlasTexture_l6mh8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SettingsIcon" type="TextureRect" parent="SettingsBackground" index="2" unique_id=24038061]
+layout_mode = 0
+offset_left = 24.8
+offset_top = 7.5
+offset_right = 36.199997
+offset_bottom = 20.0
+texture = SubResource("AtlasTexture_ren0k")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SettingsIcon2" type="TextureRect" parent="SettingsBackground" index="3" unique_id=964756783]
+layout_mode = 0
+offset_left = 73.8
+offset_top = 8.25
+offset_right = 85.200005
+offset_bottom = 20.75
+texture = SubResource("AtlasTexture_ren0k")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="pixelDecor" type="TextureRect" parent="SettingsBackground" index="4" unique_id=919576632]
+layout_mode = 0
+offset_left = -1.8000011
+offset_top = 60.75
+offset_right = 112.59999
+offset_bottom = 107.5
+texture = ExtResource("5_l5nfu")
+expand_mode = 1
+
+[node name="quit" parent="." index="1" unique_id=254330136]
+visible = false
+
+[node name="exit_settings" parent="." index="2" unique_id=1476867230]
+offset_left = 475.5
+offset_top = 9.0
+offset_right = 523.5
+offset_bottom = 56.0
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxTexture_68yed")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_eigjj")
+theme_override_styles/hover = SubResource("StyleBoxTexture_l5nfu")
+text = "
+
+"
+
+[node name="settings" parent="." index="3" unique_id=2103614951]
+visible = false
+offset_left = 188.5
+offset_top = 16.0
+offset_right = 393.5
+offset_bottom = 67.0
+theme_override_colors/font_color = Color(1, 0.972549, 0.90588236, 1)
+theme_override_colors/font_outline_color = Color(0.2509804, 0.36078432, 0.23137255, 1)
+theme_override_constants/outline_size = 7
+theme_override_font_sizes/font_size = 50
+
+[node name="Music" parent="." index="4" unique_id=1034526901]
+offset_left = 140.5
+offset_top = 125.0
+offset_right = 461.5
+offset_bottom = 147.0
+theme_override_icons/grabber = ExtResource("4_ymhxn")
+theme_override_icons/grabber_highlight = ExtResource("4_ymhxn")
+theme_override_icons/grabber_disabled = SubResource("GradientTexture2D_lve00")
+theme_override_styles/slider = SubResource("StyleBoxFlat_ymhxn")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_68yed")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_eigjj")
+
+[node name="music" parent="Music" index="0" unique_id=1270711414]
+offset_left = -6.0
+offset_top = -28.0
+offset_right = 79.0
+offset_bottom = 8.0
+theme_override_colors/font_color = Color(0.1882353, 0.27058825, 0.16862746, 1)
+theme_override_font_sizes/font_size = 30
+
+[node name="SFX" parent="." index="5" unique_id=1438196152]
+offset_left = 146.5
+offset_top = 230.0
+offset_right = 462.5
+offset_bottom = 253.0
+theme_override_icons/grabber = ExtResource("4_ymhxn")
+theme_override_icons/grabber_highlight = SubResource("GradientTexture2D_68yed")
+theme_override_styles/slider = SubResource("StyleBoxFlat_ymhxn")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_68yed")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_eigjj")
+
+[node name="sfx" parent="SFX" index="0" unique_id=79694559]
+offset_left = -11.0
+offset_top = -27.0
+offset_right = 42.0
+offset_bottom = 9.0
+theme_override_colors/font_color = Color(0.1882353, 0.27058825, 0.16862746, 1)
+theme_override_font_sizes/font_size = 30
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." index="6" unique_id=2048737701]
+layout_mode = 0
+offset_left = 161.5
+offset_top = 17.0
+offset_right = 401.5
+offset_bottom = 72.0
+theme_override_colors/default_color = Color(1, 0.972549, 0.90588236, 1)
+theme_override_colors/font_outline_color = Color(0.2509804, 0.36078432, 0.23137255, 1)
+theme_override_constants/line_separation = 3
+theme_override_constants/outline_size = 7
+theme_override_fonts/normal_font = ExtResource("7_l5nfu")
+theme_override_font_sizes/normal_font_size = 52
+bbcode_enabled = true
+text = "[center][shake rate=10 level=3]Settings[/shake][/center]"
+fit_content = true
+scroll_active = false
+autowrap_mode = 0
