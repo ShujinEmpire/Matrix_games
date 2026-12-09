@@ -1,0 +1,336 @@
+[gd_scene format=3 uid="uid://dadrmytjwe2vy"]
+
+[ext_resource type="Script" uid="uid://diksc6ykl7onq" path="res://scripts/water_inv.gd" id="1_umvjf"]
+[ext_resource type="Texture2D" uid="uid://cf5n5pwpsiofk" path="res://assets/sprites/A9DF6222-53AA-47AE-9501-1B0398C48BC6.PNG" id="2_1m2x5"]
+[ext_resource type="FontFile" uid="uid://1k1nfnsyhiwj" path="res://assets/fonts/PixelOperator-Bold.ttf" id="3_uwvub"]
+[ext_resource type="Texture2D" uid="uid://bigk3p8el8qm8" path="res://assets/sprites/7EC687E4-C7D2-4832-934C-9989BB5A1CD1.PNG" id="4_t6cut"]
+[ext_resource type="Texture2D" uid="uid://cmn6blbgascmm" path="res://assets/Icon_images/CupWater_Icon.PNG" id="5_d5h34"]
+[ext_resource type="Texture2D" uid="uid://dlqcnmjl45042" path="res://assets/Icon_images/Water_Icon.png" id="6_x026h"]
+[ext_resource type="Texture2D" uid="uid://cjsouy2qa7plj" path="res://assets/Icon_images/Watercan_Icon.png" id="7_nfjwi"]
+[ext_resource type="Texture2D" uid="uid://dxlatb8lobpco" path="res://assets/sprites/5908F759-6434-46FF-ADE6-7737C653428E.PNG" id="8_ap18m"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l6mh8"]
+texture = ExtResource("2_1m2x5")
+region_rect = Rect2(0, 0, 1059.8141, 492.76013)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m7m6s"]
+atlas = ExtResource("4_t6cut")
+region = Rect2(-1.739502, -4.4420166, 519.0739, 495.47888)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_own73"]
+atlas = ExtResource("4_t6cut")
+region = Rect2(1031.6841, 0, 504.31592, 479.87918)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_20gdo"]
+atlas = ExtResource("4_t6cut")
+region = Rect2(527.583, -1.4918518, 509.61053, 476.73383)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_bef3q"]
+load_path = "res://.godot/imported/7EC687E4-C7D2-4832-934C-9989BB5A1CD1.PNG-8cea1763ea3204d249d6f87809591a7a.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_43xd0"]
+atlas = SubResource("CompressedTexture2D_bef3q")
+region = Rect2(-1.739502, -4.4420166, 519.0739, 495.47888)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_by2y4"]
+load_path = "res://.godot/imported/7EC687E4-C7D2-4832-934C-9989BB5A1CD1.PNG-8cea1763ea3204d249d6f87809591a7a.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3w36v"]
+atlas = SubResource("CompressedTexture2D_by2y4")
+region = Rect2(1031.6841, 0, 504.31592, 479.87918)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wbmt8"]
+atlas = ExtResource("4_t6cut")
+region = Rect2(515.74365, -2.297306, 507.0466, 477.75327)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_kw1tm"]
+load_path = "res://.godot/imported/7EC687E4-C7D2-4832-934C-9989BB5A1CD1.PNG-8cea1763ea3204d249d6f87809591a7a.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8ksgt"]
+atlas = SubResource("CompressedTexture2D_kw1tm")
+region = Rect2(-1.739502, -4.4420166, 519.0739, 495.47888)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_i3qn8"]
+load_path = "res://.godot/imported/7EC687E4-C7D2-4832-934C-9989BB5A1CD1.PNG-8cea1763ea3204d249d6f87809591a7a.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kcb66"]
+atlas = SubResource("CompressedTexture2D_i3qn8")
+region = Rect2(1031.6841, 0, 504.31592, 479.87918)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_k4r5d"]
+load_path = "res://.godot/imported/7EC687E4-C7D2-4832-934C-9989BB5A1CD1.PNG-8cea1763ea3204d249d6f87809591a7a.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4gbbv"]
+atlas = SubResource("CompressedTexture2D_k4r5d")
+region = Rect2(515.74365, -2.297306, 507.0466, 477.75327)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ren0k"]
+texture = ExtResource("8_ap18m")
+region_rect = Rect2(0, 0, 867.4952, 420.68762)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rfoky"]
+texture = ExtResource("8_ap18m")
+region_rect = Rect2(903.77277, 0, 870.22723, 413.97668)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s1jm0"]
+bg_color = Color(0.40392157, 0.6784314, 0.39607844, 1)
+
+[sub_resource type="Animation" id="Animation_ieywd"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("not_enough:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.8392157, 0.2784314, 0.28627452, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_e423a"]
+resource_name = "fade"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("not_enough:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.84955436, 0.18917707, 0.18713033, 1), Color(0.8509804, 0.1882353, 0.1882353, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_umvjf"]
+_data = {
+&"RESET": SubResource("Animation_ieywd"),
+&"fade": SubResource("Animation_e423a")
+}
+
+[node name="water_inv" type="Control" unique_id=632023851]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_umvjf")
+
+[node name="water_panel" type="Panel" parent="." unique_id=1885962613]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -377.0
+offset_top = -158.0
+offset_right = 194.0
+offset_bottom = 175.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_l6mh8")
+
+[node name="water_label" type="Label" parent="water_panel" unique_id=1276584004]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -50.5
+offset_top = 38.0
+offset_right = 52.5
+offset_bottom = 79.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0.9647059, 0.8627451, 1)
+theme_override_colors/font_outline_color = Color(0.1254902, 0.2901961, 0.34509805, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("3_uwvub")
+theme_override_font_sizes/font_size = 37
+text = "WATER"
+
+[node name="water_cup" type="TextureButton" parent="water_panel" unique_id=1721290645]
+layout_mode = 0
+offset_left = 53.0
+offset_top = 109.0
+offset_right = 737.441
+offset_bottom = 937.808
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = SubResource("AtlasTexture_m7m6s")
+texture_pressed = SubResource("AtlasTexture_own73")
+texture_hover = SubResource("AtlasTexture_20gdo")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="cup" type="Label" parent="water_panel/water_cup" unique_id=1438379012]
+layout_mode = 0
+offset_left = 93.084
+offset_top = 802.0724
+offset_right = 623.084
+offset_bottom = 912.0724
+theme_override_colors/font_color = Color(0.11304883, 0.11304883, 0.11304883, 1)
+theme_override_font_sizes/font_size = 80
+text = "Cup: +5 water"
+
+[node name="cup_owned" type="Label" parent="water_panel/water_cup" unique_id=1085077469]
+layout_mode = 0
+offset_left = 120.46164
+offset_top = 892.974
+offset_right = 650.4617
+offset_bottom = 1002.974
+theme_override_colors/font_color = Color(0.027409147, 0.027409151, 0.027409151, 1)
+theme_override_font_sizes/font_size = 80
+text = "cup_owned"
+
+[node name="cupIcon" type="TextureRect" parent="water_panel/water_cup" unique_id=1800773886]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 101.297104
+offset_top = 114.96368
+offset_right = -38.329285
+offset_bottom = 5.347107
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_d5h34")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="water_bottle" type="TextureButton" parent="water_panel" unique_id=2079692067]
+layout_mode = 0
+offset_left = 231.0
+offset_top = 109.0
+offset_right = 915.441
+offset_bottom = 937.808
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = SubResource("AtlasTexture_43xd0")
+texture_pressed = SubResource("AtlasTexture_3w36v")
+texture_hover = SubResource("AtlasTexture_wbmt8")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="bottle" type="Label" parent="water_panel/water_bottle" unique_id=412367961]
+layout_mode = 0
+offset_left = 71.18187
+offset_top = 807.4195
+offset_right = 729.1819
+offset_bottom = 917.4195
+theme_override_colors/font_color = Color(0.10747976, 0.10747973, 0.10747973, 1)
+theme_override_font_sizes/font_size = 80
+text = "Bottle: +10 water"
+
+[node name="bottle_owned" type="Label" parent="water_panel/water_bottle" unique_id=570444912]
+layout_mode = 0
+offset_left = 114.98607
+offset_top = 898.3211
+offset_right = 766.5737
+offset_bottom = 1008.3211
+theme_override_colors/font_color = Color(0.08662925, 0.08662925, 0.08662925, 1)
+theme_override_font_sizes/font_size = 80
+text = "Bottle_owned"
+
+[node name="bottleIcon" type="TextureRect" parent="water_panel/water_bottle" unique_id=1774272610]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 57.493053
+offset_top = 104.26935
+offset_right = 5.4751587
+offset_bottom = 112.29047
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_x026h")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="water_can" type="TextureButton" parent="water_panel" unique_id=1332799563]
+layout_mode = 0
+offset_left = 404.5
+offset_top = 109.0
+offset_right = 1087.9409
+offset_bottom = 937.808
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = SubResource("AtlasTexture_8ksgt")
+texture_pressed = SubResource("AtlasTexture_kcb66")
+texture_hover = SubResource("AtlasTexture_4gbbv")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Can" type="Label" parent="water_panel/water_can" unique_id=202810565]
+layout_mode = 0
+offset_left = 104.03485
+offset_top = 732.55945
+offset_right = 677.03485
+offset_bottom = 842.55945
+theme_override_colors/font_color = Color(0.072842635, 0.072842635, 0.072842635, 1)
+theme_override_font_sizes/font_size = 80
+text = "Can: +15 water"
+
+[node name="Can_owned" type="Label" parent="water_panel/water_can" unique_id=396008369]
+layout_mode = 0
+offset_left = 142.36354
+offset_top = 823.461
+offset_right = 715.3635
+offset_bottom = 933.461
+theme_override_colors/font_color = Color(0.09239707, 0.09239706, 0.09239706, 1)
+theme_override_font_sizes/font_size = 80
+text = "Can_owned"
+
+[node name="canIcon" type="TextureRect" parent="water_panel/water_can" unique_id=655787459]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 95.82181
+offset_top = 34.756493
+offset_right = 14.688965
+offset_bottom = 157.74127
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7_nfjwi")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="exit_water" type="Button" parent="water_panel" unique_id=1379629541]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 178.5
+offset_top = 26.0
+offset_right = 263.5
+offset_bottom = 82.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.7923222, 0.21630847, 0.1601825, 1)
+theme_override_fonts/font = ExtResource("3_uwvub")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxTexture_ren0k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_rfoky")
+theme_override_styles/hover = SubResource("StyleBoxFlat_s1jm0")
+text = "       
+EXIT"
+
+[node name="not_enough" type="Label" parent="water_panel" unique_id=687349172]
+layout_mode = 0
+offset_left = 141.5
+offset_top = 68.5
+offset_right = 411.5
+offset_bottom = 103.5
+theme_override_colors/font_color = Color(0.8392157, 0.2784314, 0.28627452, 0)
+theme_override_font_sizes/font_size = 25
+text = "YOU DON\"T HAVE ANY"
+
+[node name="animationWater" type="AnimationPlayer" parent="water_panel/not_enough" unique_id=1876710066]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_umvjf")
+
+[connection signal="visibility_changed" from="water_panel" to="." method="_on_panel_visibility_changed"]
+[connection signal="pressed" from="water_panel/water_cup" to="." method="_on_water_cup_pressed"]
+[connection signal="pressed" from="water_panel/water_bottle" to="." method="_on_water_botle_pressed"]
+[connection signal="pressed" from="water_panel/water_can" to="." method="_on_water_can_pressed"]
+[connection signal="pressed" from="water_panel/exit_water" to="." method="_on_exit_water_pressed"]
