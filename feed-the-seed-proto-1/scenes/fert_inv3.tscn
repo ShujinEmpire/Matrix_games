@@ -1,0 +1,447 @@
+[gd_scene format=3 uid="uid://b8hufp0683kom"]
+
+[ext_resource type="Script" uid="uid://die86iwklmepf" path="res://scripts/fert_inv.gd" id="1_sqi2i"]
+[ext_resource type="Texture2D" uid="uid://cf5n5pwpsiofk" path="res://assets/sprites/A9DF6222-53AA-47AE-9501-1B0398C48BC6.PNG" id="2_ia4sv"]
+[ext_resource type="FontFile" uid="uid://1k1nfnsyhiwj" path="res://assets/fonts/PixelOperator-Bold.ttf" id="3_k1upj"]
+[ext_resource type="Texture2D" uid="uid://bigk3p8el8qm8" path="res://assets/sprites/7EC687E4-C7D2-4832-934C-9989BB5A1CD1.PNG" id="4_dax1r"]
+[ext_resource type="Texture2D" uid="uid://rpftcil5vyli" path="res://assets/Icon_images/Fertilizer_Icon.png" id="5_xc076"]
+[ext_resource type="Texture2D" uid="uid://dnen7sr4hnsxa" path="res://assets/Icon_images/Fertilizer2_Icon.png" id="6_c8fmv"]
+[ext_resource type="Texture2D" uid="uid://cfh22i7xnhxco" path="res://assets/Icon_images/Fertilizer3_Icon.png" id="7_sm6kg"]
+[ext_resource type="Texture2D" uid="uid://dxlatb8lobpco" path="res://assets/sprites/5908F759-6434-46FF-ADE6-7737C653428E.PNG" id="8_umqei"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_546in"]
+texture = ExtResource("2_ia4sv")
+region_rect = Rect2(0, 534.136, 1057.0273, 489.864)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3i24m"]
+atlas = ExtResource("4_dax1r")
+region = Rect2(0, 530.03687, 505.35266, 487.18262)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ejoxu"]
+atlas = ExtResource("4_dax1r")
+region = Rect2(1027.2524, 530.8747, 506.5298, 493.93073)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pwbmg"]
+atlas = ExtResource("4_dax1r")
+region = Rect2(514.91187, 531.3997, 505.81824, 493.55865)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l6mh8"]
+bg_color = Color(0.88235295, 0.9098039, 0.8117647, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+expand_margin_left = 10.0
+expand_margin_top = 4.0
+expand_margin_right = 10.0
+expand_margin_bottom = 4.0
+shadow_color = Color(0.20784314, 0.29803923, 0.36078432, 0.2)
+shadow_size = 2
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_5is1y"]
+load_path = "res://.godot/imported/7EC687E4-C7D2-4832-934C-9989BB5A1CD1.PNG-8cea1763ea3204d249d6f87809591a7a.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xk7ge"]
+atlas = SubResource("CompressedTexture2D_5is1y")
+region = Rect2(0, 530.03687, 505.35266, 487.18262)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_sqd7o"]
+load_path = "res://.godot/imported/7EC687E4-C7D2-4832-934C-9989BB5A1CD1.PNG-8cea1763ea3204d249d6f87809591a7a.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h3nhw"]
+atlas = SubResource("CompressedTexture2D_sqd7o")
+region = Rect2(1027.2524, 530.8747, 506.5298, 493.93073)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_6h0nu"]
+load_path = "res://.godot/imported/7EC687E4-C7D2-4832-934C-9989BB5A1CD1.PNG-8cea1763ea3204d249d6f87809591a7a.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3xt1g"]
+atlas = SubResource("CompressedTexture2D_6h0nu")
+region = Rect2(514.91187, 531.3997, 505.81824, 493.55865)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ia4sv"]
+bg_color = Color(0.88235295, 0.9098039, 0.8117647, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+expand_margin_left = 10.0
+expand_margin_top = 4.0
+expand_margin_right = 10.0
+expand_margin_bottom = 4.0
+shadow_color = Color(0.20784314, 0.29803923, 0.36078432, 0.2)
+shadow_size = 2
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_6e5fx"]
+load_path = "res://.godot/imported/7EC687E4-C7D2-4832-934C-9989BB5A1CD1.PNG-8cea1763ea3204d249d6f87809591a7a.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vdbk2"]
+atlas = SubResource("CompressedTexture2D_6e5fx")
+region = Rect2(0, 530.03687, 505.35266, 487.18262)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_oukbe"]
+load_path = "res://.godot/imported/7EC687E4-C7D2-4832-934C-9989BB5A1CD1.PNG-8cea1763ea3204d249d6f87809591a7a.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c2kt2"]
+atlas = SubResource("CompressedTexture2D_oukbe")
+region = Rect2(1027.2524, 530.8747, 506.5298, 493.93073)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_t3i21"]
+load_path = "res://.godot/imported/7EC687E4-C7D2-4832-934C-9989BB5A1CD1.PNG-8cea1763ea3204d249d6f87809591a7a.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ypl3p"]
+atlas = SubResource("CompressedTexture2D_t3i21")
+region = Rect2(514.91187, 531.3997, 505.81824, 493.55865)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k1upj"]
+bg_color = Color(0.88235295, 0.9098039, 0.8117647, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+expand_margin_left = 10.0
+expand_margin_top = 4.0
+expand_margin_right = 10.0
+expand_margin_bottom = 4.0
+shadow_color = Color(0.20784314, 0.29803923, 0.36078432, 0.2)
+shadow_size = 2
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ag4qx"]
+texture = ExtResource("8_umqei")
+region_rect = Rect2(0, 494.41196, 871.42883, 392.58804)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ulsb3"]
+texture = ExtResource("8_umqei")
+region_rect = Rect2(902.72974, 500.1321, 871.27026, 386.8679)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ia4sv"]
+load_path = "res://.godot/imported/5908F759-6434-46FF-ADE6-7737C653428E.PNG-ccdab4ffddeee8d9d6e1190b4676bcdb.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_k1upj"]
+texture = SubResource("CompressedTexture2D_ia4sv")
+region_rect = Rect2(902.72974, 500.1321, 871.27026, 386.8679)
+
+[sub_resource type="Animation" id="Animation_ieywd"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("not_enough:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.8392157, 0.2784314, 0.28627452, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_e423a"]
+resource_name = "fade"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("not_enough:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.84955436, 0.18917707, 0.18713033, 1), Color(0.8509804, 0.1882353, 0.1882353, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_umvjf"]
+_data = {
+&"RESET": SubResource("Animation_ieywd"),
+&"fade": SubResource("Animation_e423a")
+}
+
+[node name="fert_inv" type="Control" unique_id=632023851]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_sqi2i")
+
+[node name="fert_panel" type="Panel" parent="." unique_id=1885962613]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -312.0
+offset_top = -146.0
+offset_right = 255.0
+offset_bottom = 193.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_546in")
+
+[node name="water_label" type="Label" parent="fert_panel" unique_id=1276584004]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -37.0
+offset_top = 27.5
+offset_right = 37.0
+offset_bottom = 58.5
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0.9647059, 0.8627451, 1)
+theme_override_colors/font_outline_color = Color(0.1882353, 0.2901961, 0.17254902, 1)
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("3_k1upj")
+theme_override_font_sizes/font_size = 38
+text = "FERTILIZER"
+
+[node name="small_fert" type="TextureButton" parent="fert_panel" unique_id=1721290645]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 89.5
+offset_right = 732.441
+offset_bottom = 918.3078
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = SubResource("AtlasTexture_3i24m")
+texture_pressed = SubResource("AtlasTexture_ejoxu")
+texture_hover = SubResource("AtlasTexture_pwbmg")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="small2" type="Label" parent="fert_panel/small_fert" unique_id=1296449444]
+layout_mode = 0
+offset_left = 65.706375
+offset_top = 780.6837
+offset_right = 657.06305
+offset_bottom = 965.6837
+theme_override_colors/font_color = Color(0.20784314, 0.3372549, 0.23137255, 1)
+theme_override_fonts/font = ExtResource("3_k1upj")
+theme_override_font_sizes/font_size = 100
+text = "Small
+"
+horizontal_alignment = 1
+
+[node name="small" type="Label" parent="fert_panel/small_fert" unique_id=1438379012]
+layout_mode = 0
+offset_left = 202.59451
+offset_top = 909.0154
+offset_right = 843.5945
+offset_bottom = 1019.0154
+theme_override_colors/font_color = Color(0.3372549, 0.5411765, 0.23921569, 1)
+theme_override_fonts/font = ExtResource("3_k1upj")
+theme_override_font_sizes/font_size = 81
+text = "+5 growth"
+
+[node name="small_owned" type="Label" parent="fert_panel/small_fert" unique_id=1085077469]
+layout_mode = 0
+offset_left = 175.2169
+offset_top = 1026.6527
+offset_right = 596.8324
+offset_bottom = 1136.6527
+theme_override_colors/font_color = Color(0.38431373, 0.4509804, 0.3019608, 1)
+theme_override_fonts/font = ExtResource("3_k1upj")
+theme_override_font_sizes/font_size = 80
+theme_override_styles/normal = SubResource("StyleBoxFlat_l6mh8")
+text = "Owned:"
+horizontal_alignment = 1
+
+[node name="smallfertIcon" type="TextureRect" parent="fert_panel/small_fert" unique_id=1316997179]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.951054
+offset_top = -69.512955
+offset_right = 98.55939
+offset_bottom = 5.347168
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_xc076")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="med_fert" type="TextureButton" parent="fert_panel" unique_id=2079692067]
+layout_mode = 0
+offset_left = 227.5
+offset_top = 89.49999
+offset_right = 911.941
+offset_bottom = 918.308
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = SubResource("AtlasTexture_xk7ge")
+texture_pressed = SubResource("AtlasTexture_h3nhw")
+texture_hover = SubResource("AtlasTexture_3xt1g")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="med" type="Label" parent="fert_panel/med_fert" unique_id=412367961]
+layout_mode = 0
+offset_left = 79.39516
+offset_top = 786.0309
+offset_right = 670.75214
+offset_bottom = 991.0309
+theme_override_colors/font_color = Color(0.20784314, 0.3372549, 0.23137255, 1)
+theme_override_fonts/font = ExtResource("3_k1upj")
+theme_override_font_sizes/font_size = 100
+text = "Medium"
+horizontal_alignment = 1
+
+[node name="med2" type="Label" parent="fert_panel/med_fert" unique_id=1320883225]
+layout_mode = 0
+offset_left = 172.4791
+offset_top = 909.01544
+offset_right = 967.4791
+offset_bottom = 1019.0154
+theme_override_colors/font_color = Color(0.3372549, 0.5411765, 0.23921569, 1)
+theme_override_fonts/font = ExtResource("3_k1upj")
+theme_override_font_sizes/font_size = 81
+text = "+10 growth"
+
+[node name="med_owned" type="Label" parent="fert_panel/med_fert" unique_id=570444912]
+layout_mode = 0
+offset_left = 167.00357
+offset_top = 1026.6526
+offset_right = 588.6186
+offset_bottom = 1136.6526
+theme_override_colors/font_color = Color(0.38431373, 0.4509804, 0.3019608, 1)
+theme_override_fonts/font = ExtResource("3_k1upj")
+theme_override_font_sizes/font_size = 80
+theme_override_styles/normal = SubResource("StyleBoxFlat_ia4sv")
+text = "Owned:"
+horizontal_alignment = 1
+
+[node name="mediumfertIcon" type="TextureRect" parent="fert_panel/med_fert" unique_id=198539833]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 90.34625
+offset_top = -37.430073
+offset_right = -5.475586
+offset_bottom = -16.041382
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_c8fmv")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="large_fert" type="TextureButton" parent="fert_panel" unique_id=1332799563]
+layout_mode = 0
+offset_left = 404.5
+offset_top = 89.5
+offset_right = 1088.9409
+offset_bottom = 918.308
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = SubResource("AtlasTexture_vdbk2")
+texture_pressed = SubResource("AtlasTexture_c2kt2")
+texture_hover = SubResource("AtlasTexture_ypl3p")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="large" type="Label" parent="fert_panel/large_fert" unique_id=202810565]
+layout_mode = 0
+offset_left = 101.29709
+offset_top = 780.68384
+offset_right = 692.65405
+offset_bottom = 985.68384
+theme_override_colors/font_color = Color(0.20784314, 0.3372549, 0.23137255, 1)
+theme_override_fonts/font = ExtResource("3_k1upj")
+theme_override_font_sizes/font_size = 100
+text = "Large"
+horizontal_alignment = 1
+
+[node name="large2" type="Label" parent="fert_panel/large_fert" unique_id=1000612776]
+layout_mode = 0
+offset_left = 216.283
+offset_top = 909.015
+offset_right = 907.283
+offset_bottom = 1019.015
+theme_override_colors/font_color = Color(0.3372549, 0.5411765, 0.23921569, 1)
+theme_override_fonts/font = ExtResource("3_k1upj")
+theme_override_font_sizes/font_size = 81
+text = "+15 growth"
+
+[node name="large_owned" type="Label" parent="fert_panel/large_fert" unique_id=396008369]
+layout_mode = 0
+offset_left = 205.33209
+offset_top = 1026.6527
+offset_right = 626.9471
+offset_bottom = 1136.6527
+theme_override_colors/font_color = Color(0.38431373, 0.4509804, 0.3019608, 1)
+theme_override_fonts/font = ExtResource("3_k1upj")
+theme_override_font_sizes/font_size = 80
+theme_override_styles/normal = SubResource("StyleBoxFlat_k1upj")
+text = "Owned:"
+horizontal_alignment = 1
+
+[node name="largefertIcon" type="TextureRect" parent="fert_panel/large_fert" unique_id=520382686]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 93.0838
+offset_top = 74.86007
+offset_right = 54.755188
+offset_bottom = 122.984436
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7_sm6kg")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="exit_fert" type="Button" parent="fert_panel" unique_id=1379629541]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 184.25
+offset_top = 34.5
+offset_right = 262.25
+offset_bottom = 77.5
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.7923222, 0.21630847, 0.1601825, 1)
+theme_override_fonts/font = ExtResource("3_k1upj")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxTexture_ag4qx")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ulsb3")
+theme_override_styles/hover = SubResource("StyleBoxTexture_k1upj")
+
+[node name="Label" type="Label" parent="fert_panel/exit_fert" unique_id=276267827]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 9.0
+offset_right = 81.0
+offset_bottom = 32.0
+theme_override_fonts/font = ExtResource("3_k1upj")
+text = "  EXIT"
+
+[node name="not_enough" type="Label" parent="fert_panel" unique_id=687349172]
+layout_mode = 0
+offset_left = 141.5
+offset_top = 68.5
+offset_right = 411.5
+offset_bottom = 103.5
+theme_override_colors/font_color = Color(0.8392157, 0.2784314, 0.28627452, 0)
+theme_override_font_sizes/font_size = 25
+text = "YOU DON\"T HAVE ANY"
+
+[node name="animationFert" type="AnimationPlayer" parent="fert_panel/not_enough" unique_id=1876710066]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_umvjf")
+
+[connection signal="visibility_changed" from="fert_panel" to="." method="_on_fert_panel_visibility_changed"]
+[connection signal="visibility_changed" from="fert_panel" to="." method="_on_panel_visibility_changed"]
+[connection signal="pressed" from="fert_panel/small_fert" to="." method="_on_water_cup_pressed"]
+[connection signal="pressed" from="fert_panel/small_fert" to="." method="_on_small_fert_pressed"]
+[connection signal="pressed" from="fert_panel/med_fert" to="." method="_on_med_fert_pressed"]
+[connection signal="pressed" from="fert_panel/med_fert" to="." method="_on_water_botle_pressed"]
+[connection signal="pressed" from="fert_panel/large_fert" to="." method="_on_large_fert_pressed"]
+[connection signal="pressed" from="fert_panel/large_fert" to="." method="_on_water_can_pressed"]
+[connection signal="pressed" from="fert_panel/exit_fert" to="." method="_on_exit_fert_pressed"]
+[connection signal="pressed" from="fert_panel/exit_fert" to="." method="_on_exit_water_pressed"]

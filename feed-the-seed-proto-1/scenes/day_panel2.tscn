@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://b0ffaupr0y5cu"]
+
+[ext_resource type="FontFile" uid="uid://1k1nfnsyhiwj" path="res://assets/fonts/PixelOperator-Bold.ttf" id="1_i8vhw"]
+[ext_resource type="Texture2D" uid="uid://64pl2102w40" path="res://assets/sprites/2CEC3884-0BCA-4959-A7AB-3082C36B054C.PNG" id="1_yxtdx"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_07es1"]
+texture = ExtResource("1_yxtdx")
+
+[node name="DayPanel" type="Panel" unique_id=308189022]
+custom_minimum_size = Vector2(180, 75)
+offset_left = 13.0
+offset_top = -24.0
+offset_right = 323.0
+offset_bottom = 106.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_07es1")
+
+[node name="day_label" type="Label" parent="." unique_id=1235411767]
+visible = false
+layout_mode = 0
+offset_left = 101.0
+offset_top = 45.0
+offset_right = 271.0
+offset_bottom = 112.0
+theme_override_colors/font_color = Color(0.32941177, 0.21568628, 0.16078432, 1)
+theme_override_fonts/font = ExtResource("1_i8vhw")
+theme_override_font_sizes/font_size = 32
+text = "Day: day:int"
+horizontal_alignment = 1
+vertical_alignment = 1

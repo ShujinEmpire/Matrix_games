@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://ftj4ugygdlwj"]
+
+[ext_resource type="PackedScene" uid="uid://1erj0i1ublio" path="res://scenes/settings.tscn" id="1_i4r0b"]
+[ext_resource type="Script" uid="uid://df3kfwm2k046j" path="res://scripts/settings_main_menu.gd" id="2_p0lr1"]
+[ext_resource type="FontFile" uid="uid://1k1nfnsyhiwj" path="res://assets/fonts/PixelOperator-Bold.ttf" id="3_d3him"]
+[ext_resource type="Script" uid="uid://bkpbur23cnefo" path="res://scripts/screen_toggle.gd" id="4_lve00"]
+
+[node name="settings_main_menu" unique_id=1614109875 instance=ExtResource("1_i4r0b")]
+script = ExtResource("2_p0lr1")
+
+[node name="quit" parent="." index="0" unique_id=254330136]
+visible = false
+
+[node name="Screen_toggle2" type="CheckButton" parent="." index="5" unique_id=2083167598]
+layout_mode = 0
+offset_left = 21.5
+offset_top = 212.0
+offset_right = 207.5
+offset_bottom = 246.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_d3him")
+theme_override_font_sizes/font_size = 24
+text = "Fullscreen"
+script = ExtResource("4_lve00")
+
+[connection signal="toggled" from="Screen_toggle2" to="Screen_toggle2" method="_on_toggled"]

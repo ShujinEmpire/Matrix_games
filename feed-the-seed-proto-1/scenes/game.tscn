@@ -1,0 +1,346 @@
+[gd_scene format=3 uid="uid://0a75i4f77n3u"]
+
+[ext_resource type="Script" uid="uid://c5vu5qfh27dn5" path="res://scripts/game.gd" id="1_yqjtg"]
+[ext_resource type="PackedScene" uid="uid://ba1xhbw2jtoys" path="res://scenes/tutorial.tscn" id="2_264po"]
+[ext_resource type="Texture2D" uid="uid://gx1qjfnebr84" path="res://assets/images/Background_Icon.png" id="3_bt5mj"]
+[ext_resource type="PackedScene" uid="uid://des41w66gu8p6" path="res://scenes/coin_panel.tscn" id="3_kvuet"]
+[ext_resource type="FontFile" uid="uid://1k1nfnsyhiwj" path="res://assets/fonts/PixelOperator-Bold.ttf" id="4_trtic"]
+[ext_resource type="PackedScene" uid="uid://b0ffaupr0y5cu" path="res://scenes/day_panel2.tscn" id="5_37s47"]
+[ext_resource type="PackedScene" uid="uid://xt4roojiy80a" path="res://scenes/plant_bars.tscn" id="5_iywne"]
+[ext_resource type="PackedScene" uid="uid://bxyn2dtbwinp3" path="res://scenes/coin_panel2.tscn" id="6_bt5mj"]
+[ext_resource type="PackedScene" uid="uid://d0mpgrti5furk" path="res://scenes/plant.tscn" id="6_p57ef"]
+[ext_resource type="AudioStream" uid="uid://ib4n7q6nbb6o" path="res://assets/sound/minecraft-click_0JTy0CI6.mp3" id="7_u5sy4"]
+[ext_resource type="PackedScene" uid="uid://bnp2vpdyq1qat" path="res://scenes/plant_status_panel2.tscn" id="8_1kice"]
+[ext_resource type="AudioStream" uid="uid://e4psi33o4p8l" path="res://assets/sound/chicken-on-tree-screaming.mp3" id="8_gee14"]
+[ext_resource type="PackedScene" uid="uid://dkacsuvx10fn4" path="res://scenes/background_music.tscn" id="9_0tnpc"]
+[ext_resource type="FontFile" uid="uid://b0ao71j7igwii" path="res://assets/fonts/GrapeSoda.ttf" id="9_bhx41"]
+[ext_resource type="PackedScene" uid="uid://8j8gg8armayi" path="res://scenes/shop_panel3.tscn" id="10_5newe"]
+[ext_resource type="Texture2D" uid="uid://bx1fdkfo601ne" path="res://assets/sprites/Pastel plant care sprite atlas.png" id="10_qnb83"]
+[ext_resource type="PackedScene" uid="uid://1erj0i1ublio" path="res://scenes/settings.tscn" id="10_vtaks"]
+[ext_resource type="AudioStream" uid="uid://cb2cqivbclewt" path="res://assets/sound/re-zero-return-by-death2.mp3" id="11_ssvqc"]
+[ext_resource type="Texture2D" uid="uid://2b6nnwvajy3u" path="res://assets/sprites/52CAF089-F862-4F8F-8097-EB629A958032.PNG" id="11_sww3w"]
+[ext_resource type="PackedScene" uid="uid://4vlkqfk7ktj7" path="res://scenes/water_inv3.tscn" id="18_5newe"]
+[ext_resource type="PackedScene" uid="uid://b8hufp0683kom" path="res://scenes/fert_inv3.tscn" id="19_5newe"]
+[ext_resource type="PackedScene" uid="uid://cknl071biqhr8" path="res://scenes/button_manager2.tscn" id="19_e1j6l"]
+[ext_resource type="PackedScene" uid="uid://cbcmecj8e7s6p" path="res://scenes/game_ui2.tscn" id="21_5newe"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yid0q"]
+texture = ExtResource("10_qnb83")
+region_rect = Rect2(681.3017, 167.81334, 559.49835, 232.91328)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_suyxu"]
+load_path = "res://.godot/imported/Pastel plant care sprite atlas.png-81ed6442e98951d10dc696f386a63150.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_sgl2t"]
+texture = SubResource("CompressedTexture2D_suyxu")
+region_rect = Rect2(681.3017, 167.81334, 559.49835, 232.91328)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qouja"]
+load_path = "res://.godot/imported/Pastel plant care sprite atlas.png-81ed6442e98951d10dc696f386a63150.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wljb1"]
+texture = SubResource("CompressedTexture2D_qouja")
+region_rect = Rect2(681.3017, 167.81334, 559.49835, 232.91328)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xna76"]
+atlas = ExtResource("11_sww3w")
+region = Rect2(0, -17.988647, 526.9159, 566.1727)
+
+[sub_resource type="Animation" id="Animation_lnu2h"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_gee14"]
+resource_name = "fade_in"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.93333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_iywne"]
+resource_name = "fade_out"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.033333335, 0.93333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_p57ef"]
+_data = {
+&"RESET": SubResource("Animation_lnu2h"),
+&"fade_in": SubResource("Animation_gee14"),
+&"fade_out": SubResource("Animation_iywne")
+}
+
+[sub_resource type="Animation" id="Animation_0tnpc"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("fade_transition:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("scream:playing")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_vtaks"]
+resource_name = "fade_out"
+length = 4.0333333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("fade_transition:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3.9333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("scream:playing")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(-0.4, 0),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_kvpfn"]
+_data = {
+&"RESET": SubResource("Animation_0tnpc"),
+&"fade_out": SubResource("Animation_vtaks")
+}
+
+[node name="Game" type="Node2D" unique_id=1160167892]
+script = ExtResource("1_yqjtg")
+
+[node name="tutorial" parent="." unique_id=1141328483 instance=ExtResource("2_264po")]
+visible = false
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1491007825]
+position = Vector2(578, 326)
+scale = Vector2(0.2915, 0.16524999)
+texture = ExtResource("3_bt5mj")
+
+[node name="Background2" type="Sprite2D" parent="Background" unique_id=554271163]
+position = Vector2(35.234802, 5101.1123)
+rotation = 3.1300495
+scale = Vector2(1.0021808, 1.7751734)
+texture = ExtResource("3_bt5mj")
+
+[node name="plant" parent="." unique_id=809955899 instance=ExtResource("6_p57ef")]
+position = Vector2(150, 213)
+scale = Vector2(0.76199794, 0.7358303)
+
+[node name="DayPanel" parent="." unique_id=308189022 instance=ExtResource("5_37s47")]
+offset_left = -3.0
+offset_top = 45.0
+offset_right = 307.0
+offset_bottom = 175.0
+
+[node name="coin_panel" parent="." unique_id=1816223565 instance=ExtResource("6_bt5mj")]
+offset_left = 785.0
+offset_top = -4.0
+offset_right = 986.0
+
+[node name="coins_count" type="Label" parent="coin_panel" unique_id=2124105320]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 13.0
+offset_right = 154.0
+offset_bottom = 60.0
+theme_override_colors/font_color = Color(0.024029793, 0.024029795, 0.024029793, 1)
+theme_override_fonts/font = ExtResource("4_trtic")
+theme_override_font_sizes/font_size = 36
+text = "0"
+
+[node name="coin_panel_prev" parent="." unique_id=5942248 instance=ExtResource("3_kvuet")]
+visible = false
+offset_left = 235.0
+offset_top = 3.0
+offset_right = 435.0
+offset_bottom = 58.0
+
+[node name="settings2" type="Button" parent="." unique_id=1634096015]
+offset_left = 8.0
+offset_right = 190.0
+offset_bottom = 49.0
+theme_override_colors/font_color = Color(0.14117648, 0.23137255, 0.16470589, 1)
+theme_override_colors/font_outline_color = Color(1, 0.9490196, 0.8392157, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("9_bhx41")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_yid0q")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_sgl2t")
+theme_override_styles/hover = SubResource("StyleBoxTexture_wljb1")
+text = "  Settings"
+
+[node name="setIcon" type="TextureRect" parent="settings2" unique_id=1424546712]
+layout_mode = 0
+offset_left = 11.0
+offset_top = 1.0
+offset_right = 51.0
+offset_bottom = 41.0
+texture = SubResource("AtlasTexture_xna76")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="day_label" type="Label" parent="." unique_id=116126381]
+offset_left = 100.0
+offset_top = 114.0
+offset_right = 270.0
+offset_bottom = 146.0
+theme_override_colors/font_color = Color(0.14117648, 0.23137255, 0.16470589, 1)
+theme_override_fonts/font = ExtResource("4_trtic")
+theme_override_font_sizes/font_size = 32
+text = "Day: day:int"
+
+[node name="PlantStatusPanel" parent="." unique_id=910947613 instance=ExtResource("8_1kice")]
+offset_left = -9.0
+offset_top = 170.0
+offset_right = 363.0
+offset_bottom = 546.0
+
+[node name="fade_transition" type="ColorRect" parent="." unique_id=932788367]
+visible = false
+z_index = 1
+offset_left = -33.0
+offset_top = -31.0
+offset_right = 1175.0
+offset_bottom = 829.0
+color = Color(0, 0, 0, 1)
+
+[node name="fade_animation" type="AnimationPlayer" parent="fade_transition" unique_id=1800263692]
+libraries/ = SubResource("AnimationLibrary_p57ef")
+
+[node name="fade_scream" type="AnimationPlayer" parent="fade_transition" unique_id=1238355044]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_kvpfn")
+
+[node name="fade_timer" type="Timer" parent="fade_transition" unique_id=1558939274]
+wait_time = 2.5
+one_shot = true
+
+[node name="shop_panel" parent="." unique_id=636949125 instance=ExtResource("10_5newe")]
+visible = false
+offset_left = 356.0
+offset_top = 48.0
+offset_right = 894.0
+offset_bottom = 641.0
+
+[node name="plant_bars" parent="." unique_id=829884784 instance=ExtResource("5_iywne")]
+offset_left = 23.0
+offset_top = 275.0
+offset_right = 220.0
+offset_bottom = 340.0
+
+[node name="click" type="AudioStreamPlayer2D" parent="." unique_id=914892574]
+stream = ExtResource("7_u5sy4")
+volume_db = 1.5
+bus = &"SFX"
+
+[node name="returned" type="AudioStreamPlayer2D" parent="." unique_id=269499743]
+stream = ExtResource("11_ssvqc")
+volume_db = 1.5
+bus = &"SFX"
+
+[node name="scream" type="AudioStreamPlayer2D" parent="." unique_id=1717105419]
+position = Vector2(6.1035156e-05, -3.0517578e-05)
+stream = ExtResource("8_gee14")
+bus = &"SFX"
+
+[node name="background_music" parent="." unique_id=1969795133 instance=ExtResource("9_0tnpc")]
+autoplay = true
+
+[node name="settings" parent="." unique_id=1614109875 instance=ExtResource("10_vtaks")]
+visible = false
+offset_left = 298.0
+offset_top = 160.0
+offset_right = 923.0
+offset_bottom = 516.0
+
+[node name="button_manager2" parent="." unique_id=1823561977 instance=ExtResource("19_e1j6l")]
+offset_left = -54.0
+offset_top = -28.0
+offset_right = 91.0
+offset_bottom = 25.0
+
+[node name="plant_stage" type="Label" parent="." unique_id=58169853]
+offset_left = 40.0
+offset_top = 464.0
+offset_right = 259.0
+offset_bottom = 500.0
+theme_override_colors/font_color = Color(0.029506557, 0.029506557, 0.029506557, 1)
+theme_override_font_sizes/font_size = 26
+text = "plant_stage"
+
+[node name="water_inv" parent="." unique_id=632023851 instance=ExtResource("18_5newe")]
+visible = false
+offset_left = 689.0
+offset_top = 283.0
+offset_right = 689.0
+offset_bottom = 283.0
+
+[node name="fert_inv" parent="." unique_id=495897408 instance=ExtResource("19_5newe")]
+visible = false
+offset_left = 691.0
+offset_top = 276.0
+offset_right = 691.0
+offset_bottom = 276.0
+
+[node name="GameUI" parent="." unique_id=195389928 instance=ExtResource("21_5newe")]
+offset_left = 20.0
+offset_top = 1.0
+offset_right = 20.0
+offset_bottom = 1.0
+
+[connection signal="pressed" from="settings2" to="." method="_on_settings_pressed"]
+[connection signal="timeout" from="fade_transition/fade_timer" to="." method="_on_fade_timer_timeout"]

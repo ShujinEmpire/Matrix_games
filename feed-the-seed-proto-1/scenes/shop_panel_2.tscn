@@ -1,0 +1,547 @@
+[gd_scene format=3 uid="uid://brnlr7utm2juj"]
+
+[ext_resource type="Script" uid="uid://optr7sspifb2" path="res://scripts/shop_panel.gd" id="1_6jwop"]
+[ext_resource type="FontFile" uid="uid://1k1nfnsyhiwj" path="res://assets/fonts/PixelOperator-Bold.ttf" id="2_5igp6"]
+[ext_resource type="Texture2D" uid="uid://b3x0v3unw4j35" path="res://assets/Icon_images/ExitButton.PNG" id="3_eky5q"]
+[ext_resource type="Texture2D" uid="uid://bfv2wi61cnys8" path="res://assets/sprites/Pixel Art Sage UI Panels.png" id="3_hqyi3"]
+[ext_resource type="Texture2D" uid="uid://dlqcnmjl45042" path="res://assets/Icon_images/Water_Icon.png" id="4_y8121"]
+[ext_resource type="Texture2D" uid="uid://rpftcil5vyli" path="res://assets/Icon_images/Fertilizer_Icon.png" id="5_bbhkq"]
+[ext_resource type="Texture2D" uid="uid://dnen7sr4hnsxa" path="res://assets/Icon_images/Fertilizer2_Icon.png" id="5_jrurc"]
+[ext_resource type="Texture2D" uid="uid://cfh22i7xnhxco" path="res://assets/Icon_images/Fertilizer3_Icon.png" id="6_eky5q"]
+[ext_resource type="Texture2D" uid="uid://cmn6blbgascmm" path="res://assets/Icon_images/CupWater_Icon.PNG" id="7_tdj3k"]
+[ext_resource type="Texture2D" uid="uid://cjsouy2qa7plj" path="res://assets/Icon_images/Watercan_Icon.png" id="9_5nxic"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lnu2h"]
+bg_color = Color(0.9098039, 0.91764706, 0.84705883, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.32156864, 0.41960785, 0.31764707, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_m2neo"]
+texture = ExtResource("3_eky5q")
+region_rect = Rect2(0, 0, 684.076, 724)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_eky5q"]
+texture = ExtResource("3_eky5q")
+region_rect = Rect2(1487.72, 0, 684.28, 724)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tdj3k"]
+texture = ExtResource("3_eky5q")
+region_rect = Rect2(747.50464, 49.15561, 684.076, 724)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_hqyi3"]
+load_path = "res://.godot/imported/Pixel Art Sage UI Panels.png-5cb2d769698378792c985414f41f4edc.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_546in"]
+atlas = SubResource("CompressedTexture2D_hqyi3")
+region = Rect2(0.9868164, -2, 670.1704, 788.2442)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5igp6"]
+atlas = ExtResource("3_hqyi3")
+region = Rect2(1335.9868, 2, 670.1704, 788.2442)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_5igp6"]
+load_path = "res://.godot/imported/Pixel Art Sage UI Panels.png-5cb2d769698378792c985414f41f4edc.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hqyi3"]
+atlas = SubResource("CompressedTexture2D_5igp6")
+region = Rect2(676.987, -2, 670.17, 788.244)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aydpl"]
+atlas = ExtResource("3_hqyi3")
+region = Rect2(12.649986, 0, 625.804, 764.44324)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_bbhkq"]
+load_path = "res://.godot/imported/Pixel Art Sage UI Panels.png-5cb2d769698378792c985414f41f4edc.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vhge7"]
+atlas = SubResource("CompressedTexture2D_bbhkq")
+region = Rect2(1347.894, 0, 657.5598, 764.44324)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_jrurc"]
+load_path = "res://.godot/imported/Pixel Art Sage UI Panels.png-5cb2d769698378792c985414f41f4edc.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eky5q"]
+atlas = SubResource("CompressedTexture2D_jrurc")
+region = Rect2(683.18604, -1, 644.26794, 784.824)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0w1ug"]
+atlas = ExtResource("3_hqyi3")
+region = Rect2(0, 0, 683.788, 783)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_vhge7"]
+load_path = "res://.godot/imported/Pixel Art Sage UI Panels.png-5cb2d769698378792c985414f41f4edc.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jrurc"]
+atlas = SubResource("CompressedTexture2D_vhge7")
+region = Rect2(1325, 2, 683.788, 783)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_eky5q"]
+load_path = "res://.godot/imported/Pixel Art Sage UI Panels.png-5cb2d769698378792c985414f41f4edc.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tdj3k"]
+atlas = SubResource("CompressedTexture2D_eky5q")
+region = Rect2(669, 0, 683.788, 783)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jv73h"]
+atlas = ExtResource("3_hqyi3")
+region = Rect2(0, 0, 665.18604, 783)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_tdj3k"]
+load_path = "res://.godot/imported/Pixel Art Sage UI Panels.png-5cb2d769698378792c985414f41f4edc.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e2c7i"]
+atlas = SubResource("CompressedTexture2D_tdj3k")
+region = Rect2(1343, -2, 665.18604, 783)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_wlcxt"]
+load_path = "res://.godot/imported/Pixel Art Sage UI Panels.png-5cb2d769698378792c985414f41f4edc.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5esmi"]
+atlas = SubResource("CompressedTexture2D_wlcxt")
+region = Rect2(667, 3, 665.18604, 783)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nt5wk"]
+atlas = ExtResource("3_hqyi3")
+region = Rect2(0, -2, 676.63403, 783)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_srrxa"]
+load_path = "res://.godot/imported/Pixel Art Sage UI Panels.png-5cb2d769698378792c985414f41f4edc.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5nxic"]
+atlas = SubResource("CompressedTexture2D_srrxa")
+region = Rect2(1322.6321, 0, 684.3679, 783)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_m2neo"]
+load_path = "res://.godot/imported/Pixel Art Sage UI Panels.png-5cb2d769698378792c985414f41f4edc.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lkv3a"]
+atlas = SubResource("CompressedTexture2D_m2neo")
+region = Rect2(658, 0, 679.43, 783)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ssuxo"]
+atlas = ExtResource("3_hqyi3")
+region = Rect2(-4.841736, 0, 675.4077, 783)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_y8121"]
+load_path = "res://.godot/imported/Pixel Art Sage UI Panels.png-5cb2d769698378792c985414f41f4edc.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bbhkq"]
+atlas = SubResource("CompressedTexture2D_y8121")
+region = Rect2(1330.1582, -1, 675.4077, 783)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_5nxic"]
+load_path = "res://.godot/imported/Pixel Art Sage UI Panels.png-5cb2d769698378792c985414f41f4edc.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wlcxt"]
+atlas = SubResource("CompressedTexture2D_5nxic")
+region = Rect2(675.15826, 1, 675.4077, 783)
+
+[sub_resource type="Animation" id="Animation_ieywd"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("not_enough:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.8392157, 0.2784314, 0.28627452, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_e423a"]
+resource_name = "fade"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("not_enough:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.84955436, 0.18917707, 0.18713033, 1), Color(0.8509804, 0.1882353, 0.1882353, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_y8121"]
+_data = {
+&"RESET": SubResource("Animation_ieywd"),
+&"fade": SubResource("Animation_e423a")
+}
+
+[node name="shop_panel" type="Panel" unique_id=636949125]
+z_index = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -292.0
+offset_top = -257.0
+offset_right = 246.0
+offset_bottom = 336.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_lnu2h")
+script = ExtResource("1_6jwop")
+
+[node name="shop_label" type="Label" parent="." unique_id=1371605296]
+layout_mode = 0
+offset_left = 211.0
+offset_top = 9.0
+offset_right = 329.0
+offset_bottom = 69.0
+theme_override_colors/font_color = Color(0.25882354, 0.34509805, 0.24705882, 1)
+theme_override_colors/font_outline_color = Color(0.9933718, 0.9933718, 0.9933718, 1)
+theme_override_constants/line_spacing = 3
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("2_5igp6")
+theme_override_font_sizes/font_size = 59
+text = "Shop"
+
+[node name="exit_shop" type="Button" parent="." unique_id=1989178135]
+layout_mode = 0
+offset_left = 457.0
+offset_top = -12.0
+offset_right = 518.0
+offset_bottom = 63.0
+theme_override_colors/font_color = Color(0.32156864, 0.41960785, 0.31764707, 1)
+theme_override_colors/font_pressed_color = Color(0.32156864, 0.41960785, 0.31764707, 1)
+theme_override_colors/font_hover_color = Color(0.32156864, 0.41960785, 0.31764707, 1)
+theme_override_fonts/font = ExtResource("2_5igp6")
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxTexture_m2neo")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_eky5q")
+theme_override_styles/hover = SubResource("StyleBoxTexture_tdj3k")
+text = "  EXIT"
+
+[node name="Label" type="Label" parent="exit_shop" unique_id=19783699]
+visible = false
+layout_mode = 0
+offset_left = 20.0
+offset_top = 31.0
+offset_right = 50.0
+offset_bottom = 51.0
+theme_override_fonts/font = ExtResource("2_5igp6")
+theme_override_font_sizes/font_size = 14
+text = "EXIT"
+
+[node name="small_fert" type="TextureButton" parent="." unique_id=756309009]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -252.0
+offset_top = -198.5
+offset_right = 607.6577
+offset_bottom = 833.4999
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = SubResource("AtlasTexture_546in")
+texture_pressed = SubResource("AtlasTexture_5igp6")
+texture_hover = SubResource("AtlasTexture_hqyi3")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="small" type="Label" parent="small_fert" unique_id=654881258]
+layout_mode = 0
+offset_left = 5.4754953
+offset_top = 967.8341
+offset_right = 765.4755
+offset_bottom = 1190.8342
+theme_override_colors/font_color = Color(0.20871013, 0.20871016, 0.20871013, 1)
+theme_override_font_sizes/font_size = 80
+text = "     Small: +5 Growth
+           5 coins"
+
+[node name="mini_FertIcon" type="TextureRect" parent="small_fert" unique_id=1648401326]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 27.377628
+offset_top = 37.430046
+offset_right = 38.328552
+offset_bottom = -80.207275
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("5_bbhkq")
+expand_mode = 1
+
+[node name="med_fert" type="TextureButton" parent="." unique_id=749781139]
+layout_mode = 0
+offset_left = 192.00002
+offset_top = 98.0
+offset_right = 991.4268
+offset_bottom = 1081.8755
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = SubResource("AtlasTexture_aydpl")
+texture_pressed = SubResource("AtlasTexture_vhge7")
+texture_hover = SubResource("AtlasTexture_eky5q")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="med" type="Label" parent="med_fert" unique_id=543431160]
+layout_mode = 0
+offset_left = 87.60847
+offset_top = 973.18115
+offset_right = 874.60846
+offset_bottom = 1196.1812
+theme_override_colors/font_color = Color(0.16745102, 0.16745102, 0.16745102, 1)
+theme_override_font_sizes/font_size = 80
+text = "Medium +10 Growth
+           10 Coins"
+
+[node name="medIcon" type="TextureRect" parent="med_fert" unique_id=1953823916]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 125.93715
+offset_top = 181.80312
+offset_right = -82.13275
+offset_bottom = -149.7201
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("5_jrurc")
+expand_mode = 1
+
+[node name="big_fert" type="TextureButton" parent="." unique_id=1475545607]
+layout_mode = 0
+offset_left = 353.00003
+offset_top = 98.00001
+offset_right = 1218.133
+offset_bottom = 1108.6112
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = SubResource("AtlasTexture_0w1ug")
+texture_pressed = SubResource("AtlasTexture_jrurc")
+texture_hover = SubResource("AtlasTexture_tdj3k")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="big" type="Label" parent="big_fert" unique_id=983725425]
+layout_mode = 0
+offset_left = 109.510345
+offset_top = 978.5283
+offset_right = 792.5104
+offset_bottom = 1201.5284
+theme_override_colors/font_color = Color(0.09430439, 0.094304405, 0.09430439, 1)
+theme_override_font_sizes/font_size = 80
+text = "Large +15 Growth
+       15 coins"
+
+[node name="bigIcon" type="TextureRect" parent="big_fert" unique_id=76812318]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 142.36371
+offset_top = 245.96886
+offset_right = -76.65729
+offset_bottom = -5.347168
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_eky5q")
+expand_mode = 1
+
+[node name="water_cup" type="TextureButton" parent="." unique_id=792823645]
+layout_mode = 0
+offset_left = 17.000011
+offset_top = 355.0
+offset_right = 860.23096
+offset_bottom = 1360.2642
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = SubResource("AtlasTexture_jv73h")
+texture_pressed = SubResource("AtlasTexture_e2c7i")
+texture_hover = SubResource("AtlasTexture_5esmi")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="cup" type="Label" parent="water_cup" unique_id=929583139]
+layout_mode = 0
+offset_left = 169.74136
+offset_top = 957.1397
+offset_right = 699.74133
+offset_bottom = 1180.1396
+theme_override_colors/font_color = Color(0.1148968, 0.11489681, 0.1148968, 1)
+theme_override_font_sizes/font_size = 80
+text = "Cup: +5 water
+      5 coins"
+
+[node name="cupIcon" type="TextureRect" parent="water_cup" unique_id=11229565]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 142.36362
+offset_top = 208.53876
+offset_right = -76.65747
+offset_bottom = -171.10895
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("7_tdj3k")
+expand_mode = 1
+
+[node name="water_botle" type="TextureButton" parent="." unique_id=968733911]
+layout_mode = 0
+offset_left = 189.0
+offset_top = 355.0
+offset_right = 1043.1821
+offset_bottom = 1344.2227
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = SubResource("AtlasTexture_nt5wk")
+texture_pressed = SubResource("AtlasTexture_5nxic")
+texture_hover = SubResource("AtlasTexture_lkv3a")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="bottle" type="Label" parent="water_botle" unique_id=2090442658]
+layout_mode = 0
+offset_left = 125.93712
+offset_top = 957.1397
+offset_right = 783.93713
+offset_bottom = 1180.1396
+theme_override_colors/font_color = Color(0.054142185, 0.05414217, 0.05414217, 1)
+theme_override_font_sizes/font_size = 80
+text = "Bottle: +10 water
+       10 coins"
+
+[node name="bottleIcon" type="TextureRect" parent="water_botle" unique_id=804143891]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 87.60843
+offset_top = 272.70456
+offset_right = -60.230713
+offset_bottom = -80.207275
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_y8121")
+expand_mode = 1
+
+[node name="water_can" type="TextureButton" parent="." unique_id=165989441]
+layout_mode = 0
+offset_left = 354.0
+offset_top = 355.0
+offset_right = 1213.6575
+offset_bottom = 1344.2227
+scale = Vector2(0.18263087, 0.18701553)
+texture_normal = SubResource("AtlasTexture_ssuxo")
+texture_pressed = SubResource("AtlasTexture_bbhkq")
+texture_hover = SubResource("AtlasTexture_wlcxt")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Can" type="Label" parent="water_can" unique_id=514828510]
+layout_mode = 0
+offset_left = 175.21667
+offset_top = 967.834
+offset_right = 748.2167
+offset_bottom = 1190.834
+theme_override_colors/font_color = Color(0.0316549, 0.0316549, 0.031654898, 1)
+theme_override_font_sizes/font_size = 80
+text = "Can: +15 water
+        15 coins"
+
+[node name="canIcon" type="TextureRect" parent="water_can" unique_id=1103087946]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 142.36365
+offset_top = 139.02583
+offset_right = -38.328735
+offset_bottom = -53.47174
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("9_5nxic")
+expand_mode = 1
+
+[node name="fert_label" type="Label" parent="." unique_id=907649982]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -75.5
+offset_top = 72.0
+offset_right = 76.5
+offset_bottom = 115.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.32156864, 0.41960785, 0.31764707, 1)
+theme_override_colors/font_outline_color = Color(0.03610091, 0.03610091, 0.03610091, 1)
+theme_override_fonts/font = ExtResource("2_5igp6")
+theme_override_font_sizes/font_size = 32
+text = "FERTILIZER"
+
+[node name="water_label" type="Label" parent="." unique_id=1863908928]
+layout_mode = 0
+offset_left = 230.0
+offset_top = 327.0
+offset_right = 312.0
+offset_bottom = 366.0
+theme_override_colors/font_color = Color(0.32156864, 0.41960785, 0.31764707, 1)
+theme_override_fonts/font = ExtResource("2_5igp6")
+theme_override_font_sizes/font_size = 32
+text = "WATER"
+
+[node name="not_enough" type="Label" parent="." unique_id=1716233109]
+visible = false
+layout_mode = 0
+offset_left = 124.0
+offset_top = 54.0
+offset_right = 376.0
+offset_bottom = 89.0
+theme_override_colors/font_color = Color(0.8392157, 0.2784314, 0.28627452, 0)
+theme_override_font_sizes/font_size = 25
+text = "NOT ENOUGH COINS"
+
+[node name="animationCoins" type="AnimationPlayer" parent="not_enough" unique_id=593363366]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_y8121")
+
+[node name="Fertlizer_Divider" type="ColorRect" parent="." unique_id=1645454577]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 103.0
+offset_right = 519.0
+offset_bottom = 107.0
+mouse_filter = 2
+color = Color(0.60784316, 0.68235296, 0.5529412, 1)
+
+[node name="Water_Divider" type="ColorRect" parent="." unique_id=1259543149]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 358.0
+offset_right = 523.0
+offset_bottom = 362.0
+mouse_filter = 2
+color = Color(0.60784316, 0.68235296, 0.5529412, 1)
+
+[connection signal="pressed" from="exit_shop" to="." method="_on_exit_shop_pressed"]
+[connection signal="pressed" from="small_fert" to="." method="_on_small_fert_pressed"]
+[connection signal="pressed" from="med_fert" to="." method="_on_med_fert_pressed"]
+[connection signal="pressed" from="big_fert" to="." method="_on_big_fert_pressed"]
+[connection signal="pressed" from="water_cup" to="." method="_on_water_cup_pressed"]
+[connection signal="pressed" from="water_botle" to="." method="_on_water_botle_pressed"]
+[connection signal="pressed" from="water_can" to="." method="_on_water_can_pressed"]
